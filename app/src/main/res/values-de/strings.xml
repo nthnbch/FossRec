@@ -1,0 +1,145 @@
+<resources>
+    <string name="app_name">FossRec</string>
+    <string name="record">Aufnehmen</string>
+    <string name="stop">Stopp</string>
+    <string name="play">Abspielen</string>
+    <string name="pause">Pause</string>
+    <string name="delete">Löschen</string>
+    <string name="rename">Umbenennen</string>
+    <string name="share">Teilen</string>
+    <string name="share_all">Alle Teile teilen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="save">Speichern</string>
+    <string name="no_recordings">Noch keine Aufnahmen.</string>
+    <string name="no_recordings_title">Noch keine Aufnahmen</string>
+    <string name="no_recordings_subtitle">Tippe auf die Schaltfläche unten, um die Aufnahme zu starten</string>
+    <string name="recording_in_progress">Aufnahme läuft…</string>
+    <string name="recording_paused">Aufnahme pausiert</string>
+    <string name="permission_required">Für Audioaufnahmen ist die Mikrofonberechtigung erforderlich.</string>
+    <string name="grant_permission">Berechtigung erteilen</string>
+    <string name="rename_recording">Aufnahme umbenennen</string>
+    <string name="new_name">Neuer Name</string>
+    <string name="delete_confirmation">Möchtest du diese Aufnahme wirklich löschen?</string>
+    <string name="recording_service_channel_name">Aufnahmedienst</string>
+    <string name="recording_service_notification_title">FossRec nimmt auf</string>
+    <string name="tap_to_stop">Tippen, um die Aufnahme zu stoppen oder zu verwalten</string>
+    <string name="biometric_prompt_title">FossRec entsperren</string>
+    <string name="biometric_prompt_subtitle">Fingerabdruck oder PIN verwenden</string>
+    <string name="biometric_description">Authentifiziere dich, um auf deine Aufnahmen zuzugreifen</string>
+    <string name="unlock">Entsperren</string>
+    <string name="search_recordings">Aufnahmen durchsuchen…</string>
+    <string name="sort_by">Sortieren nach</string>
+    <string name="sort_date_desc">Neueste zuerst</string>
+    <string name="sort_date_asc">Älteste zuerst</string>
+    <string name="sort_duration_desc">Längste zuerst</string>
+    <string name="sort_duration_asc">Kürzeste zuerst</string>
+    <string name="sort_name_asc">Name A→Z</string>
+    <string name="sort_name_desc">Name Z→A</string>
+    <string name="resume">Fortsetzen</string>
+    <string name="notification_state_recording">Aufnahme</string>
+    <string name="notification_state_paused">Pausiert</string>
+    <string name="recording_failed">Aufnahme konnte nicht gestartet werden. Wird das Mikrofon gerade verwendet?</string>
+    <string name="part_label">Teil %1$d</string>
+    <string name="group_summary">%1$d Teile · %2$s · %3$s</string>
+    <string name="group_delete_confirmation">Alle %1$d Teile dieser Aufnahme löschen?</string>
+    <string name="delete_all">Alle löschen</string>
+    <string name="linked_parts">Verknüpfte Aufnahmen</string>
+    <string name="widget_idle">Tippen zum Aufnehmen</string>
+    <string name="widget_mini_name">FossRec · Mini</string>
+    <string name="widget_large_name">FossRec · Groß</string>
+    <string name="widget_mini_description">Eine Schaltfläche zum Starten und Stoppen einer Aufnahme</string>
+    <string name="widget_large_description">Starten, stoppen, pausieren und fortsetzen mit Live-Timer</string>
+    <string name="disclaimer_title">Bevor du loslegst</string>
+    <string name="disclaimer_heading">Für Aufnahmen von Personen ist deren Einwilligung nötig</string>
+    <string name="disclaimer_body">In vielen Ländern ist es verboten, ein Gespräch ohne Einwilligung der aufgenommenen Personen aufzuzeichnen. Die Gesetze unterscheiden sich von Ort zu Ort, und es liegt an dir, die für dich geltenden Regeln zu kennen und zu beachten.
+
+FossRec ist ein Werkzeug. Du allein bist für dessen Verwendung verantwortlich. Der Entwickler übernimmt keine Haftung für Missbrauch oder für rechtliche Folgen von Aufnahmen, die mit dieser App gemacht wurden.</string>
+    <string name="disclaimer_checkbox">Ich habe es gelesen und verstanden. Ich nehme nur mit Einwilligung der betroffenen Personen auf.</string>
+    <string name="disclaimer_continue">Weiter</string>
+    <string name="disclaimer_quit">Beenden</string>
+    <string name="close">Schließen</string>
+    <string name="settings">Einstellungen</string>
+    <string name="back">Zurück</string>
+    <string name="settings_section_recording">Aufnahme</string>
+    <string name="settings_format_title">Format</string>
+    <string name="settings_format_body">M4A (AAC, 192 kbit/s, 44,1 kHz). Wird überall abgespielt und funktioniert mit den meisten Spracherkennungs-Tools.</string>
+    <string name="settings_split_intro">Lange Aufnahmen können automatisch in mehrere Dateien geteilt werden. Die Aufnahme stoppt nie: Der nächste Teil beginnt sofort, und die Teile bleiben in deiner Liste verknüpft.</string>
+    <string name="settings_split_size_title">Nach Dateigrösse teilen</string>
+    <string name="settings_split_size_body">Einen neuen Teil beginnen, sobald eine Datei diese Grösse erreicht. Nützlich für Tools mit 100-MB-Limit.</string>
+    <string name="settings_split_duration_title">Nach Dauer teilen</string>
+    <string name="settings_split_duration_body">In regelmässigen Abständen einen neuen Teil beginnen.</string>
+    <string name="settings_unit_mb">%1$d MB</string>
+    <string name="settings_unit_min">%1$d Min.</string>
+    <string name="settings_size_estimate">Etwa %1$d Min. Audio pro Teil</string>
+    <string name="settings_split_note">Sind beide aktiviert, gilt die zuerst erreichte Grenze.</string>
+    <string name="settings_section_security">Sicherheit &amp; Datenschutz</string>
+    <string name="settings_lock_title">Fingerabdruck-Sperre</string>
+    <string name="settings_lock_body">Bei jedem Öffnen von FossRec nach Fingerabdruck, Gesicht oder Bildschirmsperre fragen. Standardmässig aus. Sperrt sich jedes Mal neu, wenn du die App verlässt.</string>
+    <string name="settings_lock_unavailable">Richte in den Telefoneinstellungen einen Fingerabdruck, die Gesichtsentsperrung oder eine Bildschirmsperre ein, um diese Option zu nutzen.</string>
+    <string name="settings_local_title">100 % lokal</string>
+    <string name="settings_local_body">Kein Konto, kein Tracking, und das Internet wird nur für die optionale Update-Suche und deren Download genutzt (standardmässig aus). Aufnahmen bleiben im privaten Speicher der App auf deinem Gerät.</string>
+    <string name="settings_section_appearance">Darstellung</string>
+    <string name="settings_theme_title">Design</string>
+    <string name="settings_theme_body">Auto folgt dem hellen oder dunklen Modus deines Telefons.</string>
+    <string name="theme_auto">Auto</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="settings_language_title">Sprache</string>
+    <string name="settings_language_body">Wähle die Sprache der App oder folge deinem Telefon.</string>
+    <string name="language_system">Telefonstandard</string>
+    <string name="settings_section_tips">Tipps</string>
+    <string name="settings_refresh_title">Liste aktualisieren</string>
+    <string name="settings_refresh_body">Wenn du eine Aufnahme stoppst, aktualisiert sich die Liste von selbst und die neue Aufnahme erscheint oben.</string>
+    <string name="settings_swipe_title">Wischen zum Löschen</string>
+    <string name="settings_swipe_body">Wische eine Aufnahme nach links oder rechts, um sie zu löschen. Du wirst immer zuerst um Bestätigung gebeten.</string>
+    <string name="settings_widget_title">Startbildschirm-Widget</string>
+    <string name="settings_widget_body">Füge das Mini-Widget (eine Schaltfläche) oder das grosse Widget (Timer, Pause und Fortsetzen) über deinen Launcher hinzu.</string>
+    <string name="settings_section_legal">Rechtliches</string>
+    <string name="settings_legal_title">Aufnahme und Einwilligung</string>
+    <string name="settings_legal_body">Personen ohne ihre Einwilligung aufzunehmen ist in vielen Ländern verboten. Tippen, um den vollständigen Hinweis zu lesen.</string>
+    <string name="settings_section_about">Info</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="lock_disable_title">Sperre ausschalten</string>
+    <string name="lock_disable_subtitle">Bestätige, dass du es bist</string>
+    <string name="settings_storage_title">Wo die Dateien liegen</string>
+    <string name="settings_storage_body">Aufnahmen und Einstellungen werden nur im privaten Ordner von FossRec auf deinem Telefon gespeichert (Android/data/ch.nthnbch.fossrec). Andere Apps können ihn nicht lesen, nichts wird gesichert oder hochgeladen, und beim Deinstallieren der App wird alles gelöscht. Die Dateien sind nicht verschlüsselt: Wer dein Telefon entsperren und an einen Computer anschliessen kann, kommt an sie heran.</string>
+    <string name="settings_metadata_title">Keine Metadaten</string>
+    <string name="settings_metadata_body">Kein Standort, kein Gerätename, kein Aufnahmedatum in den Audiodateien: Sie werden beim Speichern einer Aufnahme gelöscht. Nur der Dateiname (mit Datum und Uhrzeit) bleibt.</string>
+    <string name="settings_permissions_title">Berechtigungen</string>
+    <string name="settings_permissions_body">Mikrofon: zum Aufnehmen erforderlich. Benachrichtigungen: nur, um die Aufnahme in der Benachrichtigungsleiste mit den Schaltflächen Pause und Stopp anzuzeigen. Wenn du sie ablehnst, funktioniert die Aufnahme über die App und die Widgets genau gleich. Mehr nicht: kein Speicher, kein Standort, keine Kontakte. Das Internet wird nur für die optionale Update-Suche angefragt, und die Installation von Apps nur, wenn du bei einem Update auf Installieren tippst.</string>
+    <string name="settings_section_updates">Updates</string>
+    <string name="settings_update_title">Nach Updates suchen</string>
+    <string name="settings_update_body">Fragt GitHub bei jedem Öffnen von FossRec, ob eine neuere Version existiert. Standardmässig aus: Das ist das Einzige in FossRec, was das Internet nutzt. Heruntergeladen wird nur, wenn du auf Installieren tippst, und Android bittet immer um Bestätigung. Nichts über dich oder deine Aufnahmen wird gesendet.</string>
+    <string name="update_check">Jetzt prüfen</string>
+    <string name="update_checking">Prüfe…</string>
+    <string name="update_uptodate">Auf dem neuesten Stand</string>
+    <string name="update_version_available">Version %1$s verfügbar</string>
+    <string name="update_error">GitHub nicht erreichbar</string>
+    <string name="update_install">Herunterladen und installieren</string>
+    <string name="update_downloading">Lade herunter… %1$d %%</string>
+    <string name="update_downloading_unknown">Lade herunter…</string>
+    <string name="update_permission">Erlaube FossRec, Apps zu installieren, und tippe dann erneut.</string>
+    <string name="update_download_error">Download fehlgeschlagen</string>
+    <string name="settings_changelog_title">Neuigkeiten</string>
+    <string name="settings_changelog_body">Die Versionshinweise von FossRec ansehen.</string>
+    <string name="settings_changelog">Neuigkeiten</string>
+    <string name="changelog_current">Installiert</string>
+
+    <string-array name="changelog_3_5">
+        <item>Update in der App: Wird eine neue Version gefunden, lädst du sie mit einem Tipp herunter und installierst sie. Android bittet immer um Bestätigung.</item>
+        <item>Versionshinweise in der App: Einstellungen → Neuigkeiten.</item>
+        <item>Neue Sprachen: Deutsch, Italienisch und Spanisch.</item>
+    </string-array>
+    <string-array name="changelog_3_4">
+        <item>Neues Aussehen nach dem Dominium-Designsystem: reines Schwarz-Weiss, Text in Inter, Titel in UnifrakturCook, Grössen nach dem goldenen Schnitt.</item>
+        <item>Neues App-Symbol und überarbeitete Widgets.</item>
+    </string-array>
+    <string-array name="changelog_3_3">
+        <item>Alle Teile einer geteilten Aufnahme auf einmal teilen.</item>
+        <item>Optionale Update-Suche (standardmässig aus).</item>
+    </string-array>
+    <string-array name="changelog_3_2">
+        <item>Zum Ausschalten der Fingerabdruck-Sperre wird jetzt dein Fingerabdruck verlangt.</item>
+        <item>Die Einstellungen erklären, wo Dateien gespeichert werden, dass keine Metadaten bleiben und welche Berechtigungen genutzt werden.</item>
+    </string-array>
+</resources>

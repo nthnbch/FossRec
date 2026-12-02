@@ -57,6 +57,7 @@ fun MainScreen(viewModel: MainViewModel = viewModel()) {
     val checking by viewModel.checking.collectAsStateWithLifecycle()
     val checkResult by viewModel.checkResult.collectAsStateWithLifecycle()
     val isSplit by RecordingService.isSplit.collectAsStateWithLifecycle()
+    val download by viewModel.download.collectAsStateWithLifecycle()
 
     var showSettings by rememberSaveable { mutableStateOf(false) }
     var showPermissionRationale by remember { mutableStateOf(false) }
@@ -79,6 +80,8 @@ fun MainScreen(viewModel: MainViewModel = viewModel()) {
             checking = checking,
             checkResult = checkResult,
             onCheckUpdate = viewModel::checkForUpdate,
+            download = download,
+            onInstallUpdate = viewModel::downloadAndInstall,
             onBack = { showSettings = false }
         )
         return
@@ -222,7 +225,8 @@ fun MainScreen(viewModel: MainViewModel = viewModel()) {
             update?.let { release ->
                 UpdateBanner(
                     version = release.version,
-                    onOpen = { openUrl(context, release.pageUrl) },
+                    download = download,
+                    onInstall = viewModel::downloadAndInstall,
                     onDismiss = viewModel::dismissUpdate
                 )
             }
@@ -472,7 +476,12 @@ private fun shareRecordings(context: Context, recordings: List<AudioRecording>) 
 }
 
 @Composable
-private fun UpdateBanner(version: String, onOpen: () -> Unit, onDismiss: () -> Unit) {
+private fun UpdateBanner(
+    version: String,
+    download: MainViewModel.UpdateDownload,
+    onInstall: () -> Unit,
+    onDismiss: () -> Unit
+) {
     Card(
         modifier = Modifier.fillMaxWidth().padding(horizontal = Dimens.s5, vertical = Dimens.s2),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)
@@ -487,11 +496,22 @@ private fun UpdateBanner(version: String, onOpen: () -> Unit, onDismiss: () -> U
                 style = MaterialTheme.typography.bodyLarge,
                 modifier = Modifier.weight(1f)
             )
-            TextButton(onClick = onOpen) { Text(stringResource(R.string.update_open)) }
+            val busy = download is MainViewModel.UpdateDownload.Downloading
+            TextButton(onClick = onInstall, enabled = !busy) {
+                Text(
+                    if (download is MainViewModel.UpdateDownload.Downloading) updateProgressLabel(download)
+                    else stringResource(R.string.update_install)
+                )
+            }
             TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) }
         }
     }
 }
+
+@Composable
+internal fun updateProgressLabel(download: MainViewModel.UpdateDownload.Downloading): String =
+    if (download.percent >= 0) stringResource(R.string.update_downloading, download.percent)
+    else stringResource(R.string.update_downloading_unknown)
 
 internal fun openUrl(context: Context, url: String) {
     runCatching {

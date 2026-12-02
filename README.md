@@ -37,9 +37,10 @@ Every audio recorder app I tried had at least one of these problems: unnecessary
 - Pause / resume, rename, share, search and sort
 - **Automatic split** of long recordings (by file size and/or duration)
 - Optional **fingerprint lock**
-- **Dark / light / automatic** theme
+- **Dark / light / automatic** theme, in the black-and-white [Dominium design system](https://github.com/nthnbch/dominium_design-system)
 - Two **home-screen widgets** (mini, and large with pause)
-- English and French, selectable in the app
+- **English, French, German, Italian and Spanish**, selectable in the app
+- **In-app update** (optional): download and install a new version with one tap, and read the release notes inside the app
 - **No metadata** kept in the audio files
 
 All options live in **Settings** (gear icon, top right).
@@ -67,7 +68,9 @@ The lock protects the app, not the files themselves (see below).
 
 ### Theme and language
 
-In **Settings → Appearance** you can pick **Auto**, **Light** or **Dark**. Auto follows your phone's dark mode automatically (and, on Android 12 and later, your wallpaper colors — Material You). You can also choose the app language: English, French, or your phone's language.
+In **Settings → Appearance** you can pick **Auto**, **Light** or **Dark**. Auto follows your phone's light or dark mode. You can also choose the app language: English, French, German (Deutsch), Italian (Italiano), Spanish (Español), or your phone's language.
+
+The look follows the [Dominium design system](https://github.com/nthnbch/dominium_design-system): a pure black-and-white palette, Inter for text, the UnifrakturCook face for the FossRec title, and sizes based on the golden ratio.
 
 ### List refresh and swipe to delete
 
@@ -92,9 +95,11 @@ The first time, or if the microphone permission is missing, the record button op
 - **Nothing leaves the phone.** The only network access is the optional update check (below, off by default), and Android backups are disabled, so nothing is copied to the cloud either.
 - **Files are not encrypted.** The fingerprint lock only protects the app screen. Someone who can unlock your phone and connect it to a computer can still reach the files.
 
-### Update check (optional)
+### Update check and in-app update (optional)
 
-Off by default. Turn it on in **Settings → Updates**: FossRec then asks `api.github.com` for the latest release each time you open it, and shows a banner if a newer version exists. The banner opens the release page in your browser; FossRec never downloads or installs anything itself. The request contains no identifier and nothing about your recordings.
+Off by default. Turn it on in **Settings → Updates**: FossRec then asks `api.github.com` for the latest release each time you open it, and shows a banner if a newer version exists. Tap **Download and install**: the signed APK is downloaded from the GitHub release (with a progress indicator) and handed to Android's installer, which always asks you to confirm. The first time, Android sends you to a switch to allow FossRec to install apps. Nothing is downloaded until you tap, the requests contain no identifier, and nothing about your recordings is sent. Updates are signed with the same key, so they install over your current version and keep your recordings.
+
+**Settings → Updates → What's new** shows the release notes of every version inside the app, in your language, without internet.
 
 ### No metadata in the audio files
 
@@ -107,7 +112,8 @@ FossRec never requests location access and never writes GPS data. Android's reco
 | **Microphone** | Required to record audio | You cannot record |
 | **Notifications** | Show the recording in the notification bar, with Pause / Stop buttons | Recording works exactly the same, controlled from the app and the widgets |
 | Foreground service (microphone) | Keep recording when the screen is off (granted automatically, no prompt) | — |
-| Internet | Only for the optional update check: one plain request to the GitHub API to read the latest release number. Off by default; nothing is downloaded or installed, nothing about you is sent | Everything else works the same |
+| Internet | Only for the optional update check (one plain request to the GitHub API) and, when you tap Install, the download of the new APK. Off by default; nothing about you is sent | Everything else works the same |
+| Install apps | Only to install a downloaded update, when you tap **Download and install** (Android asks you to allow it) | Update from the GitHub release page instead |
 | Biometric | Only for the optional lock (granted automatically, no prompt) | — |
 
 No storage, location or contacts permission is requested.
@@ -117,8 +123,9 @@ No storage, location or contacts permission is requested.
 - Kotlin
 - Jetpack Compose (Material 3)
 - Android native (no third-party SDKs)
+- Fonts: Inter and UnifrakturCook (both under the SIL Open Font License)
 - Gradle Kotlin DSL
 
-Sizes and spacing follow the golden ratio (Fibonacci scale: 5 · 8 · 13 · 21 · 34 · 55 · 89 dp).
+Sizes and spacing follow the golden ratio (Fibonacci scale: 5 · 8 · 13 · 21 · 34 · 55 · 89 dp). The design principles are published in [dominium_design-system](https://github.com/nthnbch/dominium_design-system).
 
 Tested on Pixel 7 Pro only.

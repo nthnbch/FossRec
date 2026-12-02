@@ -1,0 +1,145 @@
+<resources>
+    <string name="app_name">FossRec</string>
+    <string name="record">Grabar</string>
+    <string name="stop">Detener</string>
+    <string name="play">Reproducir</string>
+    <string name="pause">Pausa</string>
+    <string name="delete">Eliminar</string>
+    <string name="rename">Renombrar</string>
+    <string name="share">Compartir</string>
+    <string name="share_all">Compartir todas las partes</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="no_recordings">Aún no hay grabaciones.</string>
+    <string name="no_recordings_title">Aún no hay grabaciones</string>
+    <string name="no_recordings_subtitle">Toca el botón de abajo para empezar a grabar</string>
+    <string name="recording_in_progress">Grabando…</string>
+    <string name="recording_paused">Grabación en pausa</string>
+    <string name="permission_required">Se necesita el permiso del micrófono para grabar audio.</string>
+    <string name="grant_permission">Conceder permiso</string>
+    <string name="rename_recording">Renombrar grabación</string>
+    <string name="new_name">Nuevo nombre</string>
+    <string name="delete_confirmation">¿Seguro que quieres eliminar esta grabación?</string>
+    <string name="recording_service_channel_name">Servicio de grabación</string>
+    <string name="recording_service_notification_title">FossRec está grabando</string>
+    <string name="tap_to_stop">Toca para detener o gestionar la grabación</string>
+    <string name="biometric_prompt_title">Desbloquear FossRec</string>
+    <string name="biometric_prompt_subtitle">Usa tu huella digital o PIN</string>
+    <string name="biometric_description">Autentícate para acceder a tus grabaciones</string>
+    <string name="unlock">Desbloquear</string>
+    <string name="search_recordings">Buscar grabaciones…</string>
+    <string name="sort_by">Ordenar por</string>
+    <string name="sort_date_desc">Más recientes primero</string>
+    <string name="sort_date_asc">Más antiguas primero</string>
+    <string name="sort_duration_desc">Más largas primero</string>
+    <string name="sort_duration_asc">Más cortas primero</string>
+    <string name="sort_name_asc">Nombre A→Z</string>
+    <string name="sort_name_desc">Nombre Z→A</string>
+    <string name="resume">Reanudar</string>
+    <string name="notification_state_recording">Grabando</string>
+    <string name="notification_state_paused">En pausa</string>
+    <string name="recording_failed">No se pudo iniciar la grabación. ¿Se está usando el micrófono?</string>
+    <string name="part_label">Parte %1$d</string>
+    <string name="group_summary">%1$d partes · %2$s · %3$s</string>
+    <string name="group_delete_confirmation">¿Eliminar las %1$d partes de esta grabación?</string>
+    <string name="delete_all">Eliminar todo</string>
+    <string name="linked_parts">Grabaciones vinculadas</string>
+    <string name="widget_idle">Toca para grabar</string>
+    <string name="widget_mini_name">FossRec · Mini</string>
+    <string name="widget_large_name">FossRec · Grande</string>
+    <string name="widget_mini_description">Un botón para iniciar y detener una grabación</string>
+    <string name="widget_large_description">Inicia, detén, pausa y reanuda con un temporizador en vivo</string>
+    <string name="disclaimer_title">Antes de empezar</string>
+    <string name="disclaimer_heading">Grabar a personas requiere su consentimiento</string>
+    <string name="disclaimer_body">En muchos países es ilegal grabar una conversación sin el consentimiento de las personas grabadas. Las leyes varían de un lugar a otro y te corresponde a ti conocer y respetar las normas que te afectan.
+
+FossRec es una herramienta. Solo tú eres responsable de cómo la uses. El desarrollador no asume ninguna responsabilidad por el mal uso ni por las consecuencias legales de las grabaciones hechas con esta aplicación.</string>
+    <string name="disclaimer_checkbox">He leído y entendido. Solo grabaré con el consentimiento de las personas implicadas.</string>
+    <string name="disclaimer_continue">Continuar</string>
+    <string name="disclaimer_quit">Salir</string>
+    <string name="close">Cerrar</string>
+    <string name="settings">Ajustes</string>
+    <string name="back">Atrás</string>
+    <string name="settings_section_recording">Grabación</string>
+    <string name="settings_format_title">Formato</string>
+    <string name="settings_format_body">M4A (AAC, 192 kbps, 44,1 kHz). Se reproduce en todas partes y funciona con la mayoría de herramientas de voz a texto.</string>
+    <string name="settings_split_intro">Las grabaciones largas pueden dividirse automáticamente en varios archivos. La grabación nunca se detiene: la siguiente parte empieza de inmediato y las partes quedan vinculadas en tu lista.</string>
+    <string name="settings_split_size_title">Dividir por tamaño</string>
+    <string name="settings_split_size_body">Empieza una nueva parte cuando un archivo alcanza este tamaño. Útil para herramientas limitadas a 100 MB.</string>
+    <string name="settings_split_duration_title">Dividir por duración</string>
+    <string name="settings_split_duration_body">Empieza una nueva parte a intervalos regulares.</string>
+    <string name="settings_unit_mb">%1$d MB</string>
+    <string name="settings_unit_min">%1$d min</string>
+    <string name="settings_size_estimate">Unos %1$d min de audio por parte</string>
+    <string name="settings_split_note">Si ambas están activadas, se aplica el primer límite alcanzado.</string>
+    <string name="settings_section_security">Seguridad y privacidad</string>
+    <string name="settings_lock_title">Bloqueo con huella digital</string>
+    <string name="settings_lock_body">Pide tu huella, rostro o bloqueo de pantalla cada vez que abres FossRec. Desactivado por defecto. Se vuelve a bloquear cada vez que sales de la app.</string>
+    <string name="settings_lock_unavailable">Configura una huella digital, el desbloqueo facial o un bloqueo de pantalla en los ajustes del teléfono para usar esta opción.</string>
+    <string name="settings_local_title">100 % local</string>
+    <string name="settings_local_body">Sin cuenta, sin seguimiento, e internet solo lo usa la búsqueda de actualizaciones opcional y su descarga (desactivada por defecto). Las grabaciones permanecen en el almacenamiento privado de la app en tu dispositivo.</string>
+    <string name="settings_section_appearance">Apariencia</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_body">Auto sigue el modo claro u oscuro del teléfono.</string>
+    <string name="theme_auto">Auto</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="settings_language_title">Idioma</string>
+    <string name="settings_language_body">Elige el idioma de la app o sigue el del teléfono.</string>
+    <string name="language_system">Predeterminado del teléfono</string>
+    <string name="settings_section_tips">Consejos</string>
+    <string name="settings_refresh_title">Actualización de la lista</string>
+    <string name="settings_refresh_body">Al detener una grabación, la lista se actualiza sola y la nueva grabación aparece arriba.</string>
+    <string name="settings_swipe_title">Desliza para eliminar</string>
+    <string name="settings_swipe_body">Desliza una grabación a la izquierda o a la derecha para eliminarla. Siempre se te pide confirmación antes.</string>
+    <string name="settings_widget_title">Widget de la pantalla de inicio</string>
+    <string name="settings_widget_body">Añade el widget Mini (un botón) o el widget Grande (temporizador, pausa y reanudar) desde tu launcher.</string>
+    <string name="settings_section_legal">Aviso legal</string>
+    <string name="settings_legal_title">Grabación y consentimiento</string>
+    <string name="settings_legal_body">Grabar a personas sin su consentimiento es ilegal en muchos países. Toca para leer el aviso completo.</string>
+    <string name="settings_section_about">Acerca de</string>
+    <string name="settings_version">Versión %1$s</string>
+    <string name="lock_disable_title">Desactivar el bloqueo</string>
+    <string name="lock_disable_subtitle">Confirma que eres tú</string>
+    <string name="settings_storage_title">Dónde se guardan los archivos</string>
+    <string name="settings_storage_body">Las grabaciones y los ajustes se guardan solo en la carpeta privada de FossRec en tu teléfono (Android/data/ch.nthnbch.fossrec). Otras apps no pueden leerla, no se hace copia de seguridad ni se sube nada, y todo se elimina si desinstalas la app. Los archivos no están cifrados: quien pueda desbloquear tu teléfono y conectarlo a un ordenador puede acceder a ellos.</string>
+    <string name="settings_metadata_title">Sin metadatos</string>
+    <string name="settings_metadata_body">Sin ubicación, sin nombre del dispositivo, sin fecha de grabación dentro de los archivos de audio: se borran al guardar una grabación. Solo queda el nombre del archivo (que contiene la fecha y la hora).</string>
+    <string name="settings_permissions_title">Permisos</string>
+    <string name="settings_permissions_body">Micrófono: necesario para grabar. Notificaciones: solo para mostrar la grabación en la barra de notificaciones con los botones Pausa y Detener. Si los rechazas, la grabación funciona exactamente igual desde la app y los widgets. Eso es todo: sin almacenamiento, ubicación ni contactos. Internet solo se solicita para la búsqueda de actualizaciones opcional, y la instalación de apps solo cuando tocas Instalar en una actualización.</string>
+    <string name="settings_section_updates">Actualizaciones</string>
+    <string name="settings_update_title">Buscar actualizaciones</string>
+    <string name="settings_update_body">Pregunta a GitHub si existe una versión más reciente, cada vez que abres FossRec. Desactivado por defecto: es lo único en FossRec que usa internet. La descarga solo se hace cuando tocas Instalar y Android siempre pide confirmación. No se envía nada sobre ti ni sobre tus grabaciones.</string>
+    <string name="update_check">Comprobar ahora</string>
+    <string name="update_checking">Comprobando…</string>
+    <string name="update_uptodate">Actualizada</string>
+    <string name="update_version_available">Versión %1$s disponible</string>
+    <string name="update_error">No se pudo contactar con GitHub</string>
+    <string name="update_install">Descargar e instalar</string>
+    <string name="update_downloading">Descargando… %1$d %%</string>
+    <string name="update_downloading_unknown">Descargando…</string>
+    <string name="update_permission">Permite que FossRec instale apps y vuelve a tocar.</string>
+    <string name="update_download_error">Error en la descarga</string>
+    <string name="settings_changelog_title">Novedades</string>
+    <string name="settings_changelog_body">Consulta las notas de versión de FossRec.</string>
+    <string name="settings_changelog">Novedades</string>
+    <string name="changelog_current">Instalada</string>
+
+    <string-array name="changelog_3_5">
+        <item>Actualización dentro de la app: cuando hay una nueva versión, descárgala e instálala con un toque. Android siempre pide confirmación.</item>
+        <item>Notas de versión en la app: Ajustes → Novedades.</item>
+        <item>Nuevos idiomas: alemán, italiano y español.</item>
+    </string-array>
+    <string-array name="changelog_3_4">
+        <item>Nuevo aspecto basado en el sistema de diseño Dominium: blanco y negro puros, texto en Inter, título en UnifrakturCook, medidas basadas en la proporción áurea.</item>
+        <item>Nuevo icono de la app y widgets renovados.</item>
+    </string-array>
+    <string-array name="changelog_3_3">
+        <item>Comparte todas las partes de una grabación dividida de una sola vez.</item>
+        <item>Búsqueda de actualizaciones opcional (desactivada por defecto).</item>
+    </string-array>
+    <string-array name="changelog_3_2">
+        <item>Desactivar el bloqueo con huella ahora pide tu huella.</item>
+        <item>Los ajustes explican dónde se guardan los archivos, que no se conservan metadatos y qué permisos se usan.</item>
+    </string-array>
+</resources>

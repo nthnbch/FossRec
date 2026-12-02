@@ -68,6 +68,41 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     fun dismissUpdate() { _update.value = null }
 
+    /** Progress of the update download: Idle, Downloading(percent, -1 = unknown), NeedsPermission or Failed. */
+    sealed interface UpdateDownload {
+        data object Idle : UpdateDownload
+        data class Downloading(val percent: Int) : UpdateDownload
+        data object NeedsPermission : UpdateDownload
+        data object Failed : UpdateDownload
+    }
+
+    private val _download = MutableStateFlow<UpdateDownload>(UpdateDownload.Idle)
+    val download: StateFlow<UpdateDownload> = _download.asStateFlow()
+
+    /** Downloads the newer release and opens the system installer (which always asks for confirmation). */
+    fun downloadAndInstall() {
+        val release = _update.value ?: return
+        if (_download.value is UpdateDownload.Downloading) return
+        val app = getApplication<Application>()
+        if (!UpdateChecker.canInstall(app)) {
+            // First let the user allow FossRec to install apps; they tap the button again when back.
+            _download.value = UpdateDownload.NeedsPermission
+            UpdateChecker.requestInstallPermission(app)
+            return
+        }
+        viewModelScope.launch {
+            _download.value = UpdateDownload.Downloading(0)
+            runCatching {
+                UpdateChecker.download(app, release) { _download.value = UpdateDownload.Downloading(it) }
+            }.onSuccess { file ->
+                _download.value = UpdateDownload.Idle
+                UpdateChecker.install(app, file)
+            }.onFailure {
+                _download.value = UpdateDownload.Failed
+            }
+        }
+    }
+
     init {
         // Automatic check at launch, only when the user opted in.
         if (settingsRepository.load().updateCheckEnabled) checkForUpdate()

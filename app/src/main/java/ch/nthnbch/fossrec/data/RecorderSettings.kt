@@ -6,7 +6,10 @@ enum class ThemeMode { AUTO, LIGHT, DARK }
 enum class AppLanguage(val tag: String) {
     SYSTEM(""),
     ENGLISH("en"),
-    FRENCH("fr")
+    FRENCH("fr"),
+    GERMAN("de"),
+    ITALIAN("it"),
+    SPANISH("es")
 }
 
 /** User-configurable options. */

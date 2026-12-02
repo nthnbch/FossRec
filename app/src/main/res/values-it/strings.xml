@@ -1,0 +1,145 @@
+<resources>
+    <string name="app_name">FossRec</string>
+    <string name="record">Registra</string>
+    <string name="stop">Stop</string>
+    <string name="play">Riproduci</string>
+    <string name="pause">Pausa</string>
+    <string name="delete">Elimina</string>
+    <string name="rename">Rinomina</string>
+    <string name="share">Condividi</string>
+    <string name="share_all">Condividi tutte le parti</string>
+    <string name="cancel">Annulla</string>
+    <string name="save">Salva</string>
+    <string name="no_recordings">Nessuna registrazione.</string>
+    <string name="no_recordings_title">Nessuna registrazione</string>
+    <string name="no_recordings_subtitle">Tocca il pulsante qui sotto per iniziare a registrare</string>
+    <string name="recording_in_progress">Registrazione in corso…</string>
+    <string name="recording_paused">Registrazione in pausa</string>
+    <string name="permission_required">Per registrare l’audio serve l’autorizzazione del microfono.</string>
+    <string name="grant_permission">Concedi autorizzazione</string>
+    <string name="rename_recording">Rinomina registrazione</string>
+    <string name="new_name">Nuovo nome</string>
+    <string name="delete_confirmation">Vuoi davvero eliminare questa registrazione?</string>
+    <string name="recording_service_channel_name">Servizio di registrazione</string>
+    <string name="recording_service_notification_title">FossRec sta registrando</string>
+    <string name="tap_to_stop">Tocca per fermare o gestire la registrazione</string>
+    <string name="biometric_prompt_title">Sblocca FossRec</string>
+    <string name="biometric_prompt_subtitle">Usa l’impronta digitale o il PIN</string>
+    <string name="biometric_description">Autenticati per accedere alle tue registrazioni</string>
+    <string name="unlock">Sblocca</string>
+    <string name="search_recordings">Cerca registrazioni…</string>
+    <string name="sort_by">Ordina per</string>
+    <string name="sort_date_desc">Più recenti prima</string>
+    <string name="sort_date_asc">Più vecchie prima</string>
+    <string name="sort_duration_desc">Più lunghe prima</string>
+    <string name="sort_duration_asc">Più corte prima</string>
+    <string name="sort_name_asc">Nome A→Z</string>
+    <string name="sort_name_desc">Nome Z→A</string>
+    <string name="resume">Riprendi</string>
+    <string name="notification_state_recording">Registrazione</string>
+    <string name="notification_state_paused">In pausa</string>
+    <string name="recording_failed">Impossibile avviare la registrazione. Il microfono è in uso?</string>
+    <string name="part_label">Parte %1$d</string>
+    <string name="group_summary">%1$d parti · %2$s · %3$s</string>
+    <string name="group_delete_confirmation">Eliminare tutte le %1$d parti di questa registrazione?</string>
+    <string name="delete_all">Elimina tutto</string>
+    <string name="linked_parts">Registrazioni collegate</string>
+    <string name="widget_idle">Tocca per registrare</string>
+    <string name="widget_mini_name">FossRec · Mini</string>
+    <string name="widget_large_name">FossRec · Grande</string>
+    <string name="widget_mini_description">Un pulsante per avviare e fermare una registrazione</string>
+    <string name="widget_large_description">Avvia, ferma, metti in pausa e riprendi con un timer in tempo reale</string>
+    <string name="disclaimer_title">Prima di iniziare</string>
+    <string name="disclaimer_heading">Registrare delle persone richiede il loro consenso</string>
+    <string name="disclaimer_body">In molti paesi è illegale registrare una conversazione senza il consenso delle persone registrate. Le leggi variano da un luogo all’altro e sta a te conoscere e rispettare le regole che ti riguardano.
+
+FossRec è uno strumento. Sei l’unico responsabile del modo in cui lo usi. Lo sviluppatore non accetta alcuna responsabilità per un uso improprio o per le conseguenze legali delle registrazioni fatte con questa app.</string>
+    <string name="disclaimer_checkbox">Ho letto e capito. Registrerò solo con il consenso delle persone interessate.</string>
+    <string name="disclaimer_continue">Continua</string>
+    <string name="disclaimer_quit">Esci</string>
+    <string name="close">Chiudi</string>
+    <string name="settings">Impostazioni</string>
+    <string name="back">Indietro</string>
+    <string name="settings_section_recording">Registrazione</string>
+    <string name="settings_format_title">Formato</string>
+    <string name="settings_format_body">M4A (AAC, 192 kbps, 44,1 kHz). Si riproduce ovunque e funziona con la maggior parte degli strumenti di trascrizione vocale.</string>
+    <string name="settings_split_intro">Le registrazioni lunghe possono essere divise automaticamente in più file. La registrazione non si interrompe mai: la parte successiva inizia subito e le parti restano collegate nell’elenco.</string>
+    <string name="settings_split_size_title">Dividi per dimensione</string>
+    <string name="settings_split_size_body">Inizia una nuova parte quando un file raggiunge questa dimensione. Utile per gli strumenti limitati a 100 MB.</string>
+    <string name="settings_split_duration_title">Dividi per durata</string>
+    <string name="settings_split_duration_body">Inizia una nuova parte a intervalli regolari.</string>
+    <string name="settings_unit_mb">%1$d MB</string>
+    <string name="settings_unit_min">%1$d min</string>
+    <string name="settings_size_estimate">Circa %1$d min di audio per parte</string>
+    <string name="settings_split_note">Se entrambe sono attive, vale il primo limite raggiunto.</string>
+    <string name="settings_section_security">Sicurezza e privacy</string>
+    <string name="settings_lock_title">Blocco con impronta digitale</string>
+    <string name="settings_lock_body">Chiede impronta digitale, volto o blocco schermo ogni volta che apri FossRec. Disattivato per impostazione predefinita. Si blocca di nuovo ogni volta che esci dall’app.</string>
+    <string name="settings_lock_unavailable">Configura un’impronta digitale, lo sblocco con il volto o un blocco schermo nelle impostazioni del telefono per usare questa opzione.</string>
+    <string name="settings_local_title">100 % locale</string>
+    <string name="settings_local_body">Nessun account, nessun tracciamento, e internet è usato solo dalla ricerca di aggiornamenti opzionale e dal relativo download (disattivata per impostazione predefinita). Le registrazioni restano nell’archivio privato dell’app sul tuo dispositivo.</string>
+    <string name="settings_section_appearance">Aspetto</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_body">Auto segue la modalità chiara o scura del telefono.</string>
+    <string name="theme_auto">Auto</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+    <string name="settings_language_title">Lingua</string>
+    <string name="settings_language_body">Scegli la lingua dell’app oppure segui quella del telefono.</string>
+    <string name="language_system">Predefinita del telefono</string>
+    <string name="settings_section_tips">Suggerimenti</string>
+    <string name="settings_refresh_title">Aggiornamento dell’elenco</string>
+    <string name="settings_refresh_body">Quando fermi una registrazione, l’elenco si aggiorna da solo e la nuova registrazione appare in cima.</string>
+    <string name="settings_swipe_title">Scorri per eliminare</string>
+    <string name="settings_swipe_body">Scorri una registrazione a sinistra o a destra per eliminarla. Ti verrà sempre chiesta una conferma.</string>
+    <string name="settings_widget_title">Widget della schermata Home</string>
+    <string name="settings_widget_body">Aggiungi il widget Mini (un pulsante) o il widget Grande (timer, pausa e ripresa) dal tuo launcher.</string>
+    <string name="settings_section_legal">Note legali</string>
+    <string name="settings_legal_title">Registrazione e consenso</string>
+    <string name="settings_legal_body">Registrare delle persone senza il loro consenso è illegale in molti paesi. Tocca per leggere l’avviso completo.</string>
+    <string name="settings_section_about">Informazioni</string>
+    <string name="settings_version">Versione %1$s</string>
+    <string name="lock_disable_title">Disattiva il blocco</string>
+    <string name="lock_disable_subtitle">Conferma che sei tu</string>
+    <string name="settings_storage_title">Dove sono conservati i file</string>
+    <string name="settings_storage_body">Le registrazioni e le impostazioni sono salvate solo nella cartella privata di FossRec sul telefono (Android/data/ch.nthnbch.fossrec). Le altre app non possono leggerla, nulla viene salvato in backup né caricato, e tutto viene eliminato se disinstalli l’app. I file non sono cifrati: chiunque possa sbloccare il telefono e collegarlo a un computer può accedervi.</string>
+    <string name="settings_metadata_title">Nessun metadato</string>
+    <string name="settings_metadata_body">Nessuna posizione, nessun nome del dispositivo, nessuna data di registrazione nei file audio: vengono cancellati al salvataggio della registrazione. Resta solo il nome del file (che contiene data e ora).</string>
+    <string name="settings_permissions_title">Autorizzazioni</string>
+    <string name="settings_permissions_body">Microfono: necessario per registrare. Notifiche: solo per mostrare la registrazione nella barra delle notifiche con i pulsanti Pausa e Stop. Se le rifiuti, la registrazione funziona esattamente allo stesso modo dall’app e dai widget. Tutto qui: nessun accesso a memoria, posizione o contatti. Internet è richiesto solo per la ricerca di aggiornamenti opzionale, e l’installazione di app solo quando tocchi Installa su un aggiornamento.</string>
+    <string name="settings_section_updates">Aggiornamenti</string>
+    <string name="settings_update_title">Cerca aggiornamenti</string>
+    <string name="settings_update_body">Chiede a GitHub se esiste una versione più recente, a ogni apertura di FossRec. Disattivato per impostazione predefinita: è l’unica cosa in FossRec che usa internet. Il download avviene solo quando tocchi Installa e Android chiede sempre conferma. Nulla su di te o sulle tue registrazioni viene inviato.</string>
+    <string name="update_check">Controlla ora</string>
+    <string name="update_checking">Controllo…</string>
+    <string name="update_uptodate">Aggiornato</string>
+    <string name="update_version_available">Versione %1$s disponibile</string>
+    <string name="update_error">Impossibile raggiungere GitHub</string>
+    <string name="update_install">Scarica e installa</string>
+    <string name="update_downloading">Download in corso… %1$d %%</string>
+    <string name="update_downloading_unknown">Download in corso…</string>
+    <string name="update_permission">Consenti a FossRec di installare app, poi tocca di nuovo.</string>
+    <string name="update_download_error">Download non riuscito</string>
+    <string name="settings_changelog_title">Novità</string>
+    <string name="settings_changelog_body">Consulta le note di versione di FossRec.</string>
+    <string name="settings_changelog">Novità</string>
+    <string name="changelog_current">Installata</string>
+
+    <string-array name="changelog_3_5">
+        <item>Aggiornamento nell\u2019app: quando viene trovata una nuova versione, scaricala e installala con un tocco. Android chiede sempre conferma.</item>
+        <item>Note di versione nell\u2019app: Impostazioni → Novità.</item>
+        <item>Nuove lingue: tedesco, italiano e spagnolo.</item>
+    </string-array>
+    <string-array name="changelog_3_4">
+        <item>Nuovo aspetto basato sul design system Dominium: bianco e nero puro, testo in Inter, titolo in UnifrakturCook, dimensioni basate sul rapporto aureo.</item>
+        <item>Nuova icona dell\u2019app e widget rinnovati.</item>
+    </string-array>
+    <string-array name="changelog_3_3">
+        <item>Condividi tutte le parti di una registrazione divisa in una volta sola.</item>
+        <item>Ricerca di aggiornamenti opzionale (disattivata per impostazione predefinita).</item>
+    </string-array>
+    <string-array name="changelog_3_2">
+        <item>Per disattivare il blocco con impronta digitale ora viene richiesta l\u2019impronta.</item>
+        <item>Le impostazioni spiegano dove sono conservati i file, che non viene conservato alcun metadato e quali autorizzazioni vengono usate.</item>
+    </string-array>
+</resources>

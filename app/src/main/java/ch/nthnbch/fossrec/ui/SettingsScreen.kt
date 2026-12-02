@@ -43,9 +43,16 @@ fun SettingsScreen(
     checking: Boolean,
     checkResult: MainViewModel.UpdateResult?,
     onCheckUpdate: () -> Unit,
+    download: MainViewModel.UpdateDownload,
+    onInstallUpdate: () -> Unit,
     onBack: () -> Unit
 ) {
     var showLegal by remember { mutableStateOf(false) }
+    var showChangelog by remember { mutableStateOf(false) }
+    if (showChangelog) {
+        ChangelogScreen(versionName = versionName, onClose = { showChangelog = false })
+        return
+    }
 
     Scaffold(
         topBar = {
@@ -144,7 +151,10 @@ fun SettingsScreen(
                     options = listOf(
                         AppLanguage.SYSTEM to stringResource(R.string.language_system),
                         AppLanguage.ENGLISH to "English",
-                        AppLanguage.FRENCH to "Français"
+                        AppLanguage.FRENCH to "Français",
+                        AppLanguage.GERMAN to "Deutsch",
+                        AppLanguage.ITALIAN to "Italiano",
+                        AppLanguage.SPANISH to "Español"
                     ),
                     selected = settings.language,
                     onSelect = { v -> onChange { it.copy(language = v) } }
@@ -167,7 +177,13 @@ fun SettingsScreen(
                     update = update,
                     checking = checking,
                     result = checkResult,
-                    onCheck = onCheckUpdate
+                    onCheck = onCheckUpdate,
+                    download = download,
+                    onInstall = onInstallUpdate
+                )
+                InfoRow(
+                    Icons.Default.NewReleases, R.string.settings_changelog_title, R.string.settings_changelog_body,
+                    modifier = Modifier.clickable { showChangelog = true }
                 )
             }
 
@@ -365,9 +381,10 @@ private fun UpdateOption(
     update: UpdateChecker.Release?,
     checking: Boolean,
     result: MainViewModel.UpdateResult?,
-    onCheck: () -> Unit
+    onCheck: () -> Unit,
+    download: MainViewModel.UpdateDownload,
+    onInstall: () -> Unit
 ) {
-    val context = LocalContext.current
     Row(horizontalArrangement = Arrangement.spacedBy(Dimens.s4), verticalAlignment = Alignment.CenterVertically) {
         SettingIcon(Icons.Default.SystemUpdate)
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Dimens.s1)) {
@@ -382,6 +399,9 @@ private fun UpdateOption(
     }
     if (enabled) {
         val status = when {
+            download is MainViewModel.UpdateDownload.Downloading -> updateProgressLabel(download)
+            download is MainViewModel.UpdateDownload.NeedsPermission -> stringResource(R.string.update_permission)
+            download is MainViewModel.UpdateDownload.Failed -> stringResource(R.string.update_download_error)
             checking -> stringResource(R.string.update_checking)
             update != null -> stringResource(R.string.update_version_available, update.version)
             result == MainViewModel.UpdateResult.UP_TO_DATE -> stringResource(R.string.update_uptodate)
@@ -394,7 +414,10 @@ private fun UpdateOption(
             modifier = Modifier.padding(start = Dimens.icon + Dimens.s4)
         ) {
             if (update != null) {
-                Button(onClick = { openUrl(context, update.pageUrl) }) { Text(stringResource(R.string.update_open)) }
+                Button(
+                    onClick = onInstall,
+                    enabled = download !is MainViewModel.UpdateDownload.Downloading
+                ) { Text(stringResource(R.string.update_install)) }
             } else {
                 OutlinedButton(onClick = onCheck, enabled = !checking) { Text(stringResource(R.string.update_check)) }
             }

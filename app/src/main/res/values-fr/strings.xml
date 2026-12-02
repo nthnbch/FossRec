@@ -87,10 +87,10 @@ FossRec est un outil. Vous seul êtes responsable de l\'usage que vous en faites
     <string name="settings_lock_body">Demande votre empreinte, votre visage ou votre code d\'écran à chaque ouverture de FossRec. Désactivé par défaut. Se reverrouille chaque fois que vous quittez l\'application.</string>
     <string name="settings_lock_unavailable">Configurez une empreinte, un déverrouillage facial ou un verrouillage d\'écran dans les réglages du téléphone pour utiliser cette option.</string>
     <string name="settings_local_title">100 % local</string>
-    <string name="settings_local_body">Aucun compte, aucun suivi, et Internet n\'est utilisé que par la recherche de mises à jour optionnelle (désactivée par défaut). Les enregistrements restent dans le stockage privé de l\'application, sur votre appareil.</string>
+    <string name="settings_local_body">Aucun compte, aucun suivi, et Internet n\'est utilisé que par la recherche de mises à jour optionnelle et son téléchargement (désactivée par défaut). Les enregistrements restent dans le stockage privé de l\'application, sur votre appareil.</string>
     <string name="settings_section_appearance">Apparence</string>
     <string name="settings_theme_title">Thème</string>
-    <string name="settings_theme_body">Auto suit le mode clair ou sombre du téléphone (et les couleurs du fond d\'écran sous Android 12+).</string>
+    <string name="settings_theme_body">Auto suit le mode clair ou sombre du téléphone.</string>
     <string name="theme_auto">Auto</string>
     <string name="theme_light">Clair</string>
     <string name="theme_dark">Sombre</string>
@@ -116,14 +116,40 @@ FossRec est un outil. Vous seul êtes responsable de l\'usage que vous en faites
     <string name="settings_metadata_title">Aucune métadonnée</string>
     <string name="settings_metadata_body">Aucune localisation, aucun nom d\'appareil, aucune date d\'enregistrement dans les fichiers audio : ils sont effacés à la sauvegarde. Seul le nom du fichier (qui contient la date et l\'heure) subsiste.</string>
     <string name="settings_permissions_title">Autorisations</string>
-    <string name="settings_permissions_body">Micro : nécessaire pour enregistrer. Notifications : uniquement pour afficher l\'enregistrement dans la barre de notification avec les boutons Pause et Arrêter. Si vous les refusez, l\'enregistrement fonctionne exactement pareil depuis l\'application et les widgets. C\'est tout : pas de stockage, de localisation ni de contacts. Internet n\'est demandé que pour la recherche de mises à jour optionnelle.</string>
+    <string name="settings_permissions_body">Micro : nécessaire pour enregistrer. Notifications : uniquement pour afficher l\'enregistrement dans la barre de notification avec les boutons Pause et Arrêter. Si vous les refusez, l\'enregistrement fonctionne exactement pareil depuis l\'application et les widgets. C\'est tout : pas de stockage, de localisation ni de contacts. Internet n\'est demandé que pour la recherche de mises à jour optionnelle, et l\'installation d\'applications uniquement quand vous touchez Installer sur une mise à jour.</string>
     <string name="settings_section_updates">Mises à jour</string>
     <string name="settings_update_title">Rechercher les mises à jour</string>
-    <string name="settings_update_body">Demande à GitHub s\'il existe une version plus récente, à chaque ouverture de FossRec. Désactivé par défaut : c\'est la seule chose dans FossRec qui utilise internet. Rien n\'est téléchargé ni installé, et rien sur vous ou vos enregistrements n\'est envoyé.</string>
+    <string name="settings_update_body">Demande à GitHub s\'il existe une version plus récente, à chaque ouverture de FossRec. Désactivé par défaut : c\'est la seule chose dans FossRec qui utilise internet. Rien n\'est téléchargé tant que vous ne touchez pas Installer, et Android demande toujours confirmation. Rien sur vous ou vos enregistrements n\'est envoyé.</string>
     <string name="update_check">Vérifier maintenant</string>
     <string name="update_checking">Vérification…</string>
     <string name="update_uptodate">À jour</string>
     <string name="update_version_available">Version %1$s disponible</string>
-    <string name="update_open">Voir la version</string>
     <string name="update_error">Impossible de joindre GitHub</string>
+    <string name="update_install">Télécharger et installer</string>
+    <string name="update_downloading">Téléchargement… %1$d %%</string>
+    <string name="update_downloading_unknown">Téléchargement…</string>
+    <string name="update_permission">Autorisez FossRec à installer des applications, puis touchez à nouveau.</string>
+    <string name="update_download_error">Échec du téléchargement</string>
+    <string name="settings_changelog_title">Nouveautés</string>
+    <string name="settings_changelog_body">Consulter les notes de version de FossRec.</string>
+    <string name="settings_changelog">Nouveautés</string>
+    <string name="changelog_current">Installée</string>
+
+    <string-array name="changelog_3_5">
+        <item>Mise à jour dans l\'application : quand une nouvelle version existe, téléchargez et installez-la en un geste. Android demande toujours confirmation.</item>
+        <item>Notes de version dans l\'application : Réglages → Nouveautés.</item>
+        <item>Nouvelles langues : allemand, italien et espagnol.</item>
+    </string-array>
+    <string-array name="changelog_3_4">
+        <item>Nouveau look basé sur le design system Dominium : noir et blanc pur, texte en Inter, titre en UnifrakturCook, dimensions fondées sur le nombre d\'or.</item>
+        <item>Nouvelle icône d\'application et widgets rafraîchis.</item>
+    </string-array>
+    <string-array name="changelog_3_3">
+        <item>Partager toutes les parties d\'un enregistrement découpé en une fois.</item>
+        <item>Recherche de mises à jour optionnelle (désactivée par défaut).</item>
+    </string-array>
+    <string-array name="changelog_3_2">
+        <item>Désactiver le verrouillage par empreinte demande maintenant votre empreinte.</item>
+        <item>Les réglages expliquent où sont stockés les fichiers, qu\'aucune métadonnée n\'est conservée et quelles permissions sont utilisées.</item>
+    </string-array>
 </resources>
