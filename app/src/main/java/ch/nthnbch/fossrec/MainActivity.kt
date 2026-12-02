@@ -65,7 +65,7 @@ class MainActivity : FragmentActivity() {
                 enableEdgeToEdge(
                     statusBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { darkTheme },
                     navigationBarStyle = SystemBarStyle.auto(
-                        Color.argb(0xe6, 0xFF, 0xFF, 0xFF), Color.argb(0x80, 0x1b, 0x1b, 0x1b)
+                        Color.argb(0xe6, 0xFA, 0xFA, 0xFA), Color.argb(0xcc, 0x0A, 0x0A, 0x0A)
                     ) { darkTheme }
                 )
                 onDispose {}

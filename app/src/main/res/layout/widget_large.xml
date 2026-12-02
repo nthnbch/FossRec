@@ -44,16 +44,16 @@
 
     <FrameLayout
         android:id="@+id/widget_pause"
-        android:layout_width="55dp"
-        android:layout_height="55dp"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
         android:background="@drawable/widget_button_secondary"
         android:contentDescription="@string/pause"
         android:visibility="invisible">
 
         <ImageView
             android:id="@+id/widget_pause_icon"
-            android:layout_width="34dp"
-            android:layout_height="34dp"
+            android:layout_width="21dp"
+            android:layout_height="21dp"
             android:layout_gravity="center"
             android:importantForAccessibility="no"
             android:src="@drawable/ic_pause" />
@@ -61,16 +61,16 @@
 
     <FrameLayout
         android:id="@+id/widget_button"
-        android:layout_width="72dp"
-        android:layout_height="72dp"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
         android:layout_marginStart="13dp"
         android:background="@drawable/widget_button_idle"
         android:contentDescription="@string/record">
 
         <ImageView
             android:id="@+id/widget_button_icon"
-            android:layout_width="42dp"
-            android:layout_height="42dp"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
             android:layout_gravity="center"
             android:importantForAccessibility="no"
             android:src="@drawable/ic_mic" />

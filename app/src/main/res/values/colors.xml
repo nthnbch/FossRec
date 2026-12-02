@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Dominium design system (light): card #FFFFFF, fg #0D0D0D, muted #737373, danger #EF4444 -->
 <resources>
-    <color name="widget_background">#F8FAFC</color>
-    <color name="widget_text_primary">#0F172A</color>
-    <color name="widget_text_secondary">#475569</color>
-    <color name="widget_accent">#2563EB</color>
-    <color name="widget_secondary">#475569</color>
-    <color name="widget_recording">#DC2626</color>
+    <color name="widget_background">#FFFFFF</color>
+    <color name="widget_text_primary">#0D0D0D</color>
+    <color name="widget_text_secondary">#737373</color>
+    <color name="widget_accent">#0A0A0A</color>
+    <color name="widget_secondary">#525252</color>
+    <color name="widget_recording">#EF4444</color>
 </resources>

@@ -35,6 +35,7 @@ import ch.nthnbch.fossrec.RecordingService
 import ch.nthnbch.fossrec.SortMode
 import ch.nthnbch.fossrec.data.AudioRecording
 import ch.nthnbch.fossrec.data.ListRow
+import ch.nthnbch.fossrec.ui.theme.BrandFamily
 import ch.nthnbch.fossrec.ui.theme.Dimens
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -99,6 +100,7 @@ fun MainScreen(viewModel: MainViewModel = viewModel()) {
                     Text(
                         text = stringResource(R.string.app_name),
                         style = MaterialTheme.typography.titleLarge,
+                        fontFamily = BrandFamily,
                         color = MaterialTheme.colorScheme.primary
                     )
                 },

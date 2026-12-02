@@ -41,7 +41,7 @@ private fun Modifier.groupRail(fromTop: Boolean, toBottom: Boolean, dot: Boolean
     return drawBehind {
         val x = RailWidth.toPx() / 2 + Dimens.s3.toPx()
         val dotY = RailDotY.toPx()
-        val stroke = 3.dp.toPx()
+        val stroke = Dimens.s1.toPx()
         drawLine(
             color,
             Offset(x, if (fromTop) 0f else dotY),
@@ -49,7 +49,7 @@ private fun Modifier.groupRail(fromTop: Boolean, toBottom: Boolean, dot: Boolean
             strokeWidth = stroke,
             cap = StrokeCap.Butt
         )
-        if (dot) drawCircle(color, radius = 6.dp.toPx(), center = Offset(x, dotY))
+        if (dot) drawCircle(color, radius = Dimens.s2.toPx(), center = Offset(x, dotY))
     }
 }
 
@@ -230,7 +230,7 @@ private fun RecordingItem(
     Card(
         modifier = Modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(containerColor = cardColor),
-        elevation = CardDefaults.cardElevation(defaultElevation = if (isPlaying) 4.dp else 1.dp)
+        elevation = CardDefaults.cardElevation(defaultElevation = if (isPlaying) Dimens.s1 else 1.dp)
     ) {
         Column(
             modifier = Modifier.padding(start = Dimens.s5, end = Dimens.s5, top = Dimens.s4 + Dimens.s2, bottom = Dimens.s3)
@@ -312,7 +312,7 @@ private fun RecordingItem(
 
             HorizontalDivider(
                 modifier = Modifier.padding(top = Dimens.s3, bottom = Dimens.s2),
-                thickness = 0.5.dp
+                thickness = 1.dp
             )
 
             // Actions — large glyphs on 55 dp touch targets

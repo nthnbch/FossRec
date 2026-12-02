@@ -13,6 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import ch.nthnbch.fossrec.R
+import ch.nthnbch.fossrec.ui.theme.BrandFamily
 import ch.nthnbch.fossrec.ui.theme.Dimens
 
 @Composable
@@ -39,6 +40,7 @@ fun LockScreen(error: String?, onUnlock: () -> Unit) {
             Text(
                 text = stringResource(R.string.app_name),
                 style = MaterialTheme.typography.displaySmall,
+                fontFamily = BrandFamily,
                 color = MaterialTheme.colorScheme.primary
             )
             Text(
