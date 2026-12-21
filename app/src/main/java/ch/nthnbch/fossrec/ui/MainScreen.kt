@@ -342,7 +342,7 @@ fun RecordingIndicator(durationSeconds: Long, isPaused: Boolean, part: Int?) {
         initialValue = 0.3f,
         targetValue = 1.0f,
         animationSpec = infiniteRepeatable(
-            animation = tween(600, easing = FastOutSlowInEasing),
+            animation = tween(610, easing = FastOutSlowInEasing),
             repeatMode = RepeatMode.Reverse
         ),
         label = "dotAlpha"

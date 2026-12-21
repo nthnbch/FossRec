@@ -1,10 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Dominium design system (light): card #FFFFFF, fg #0D0D0D, muted #737373, danger #EF4444 -->
+<!-- Dominium design tokens v2.0.0. GENERATED from tokens/dominium.tokens.json by scripts/build-tokens.mjs: do not edit by hand. -->
 <resources>
-    <color name="widget_background">#FFFFFF</color>
-    <color name="widget_text_primary">#0D0D0D</color>
-    <color name="widget_text_secondary">#737373</color>
+    <color name="d_bg">#FAFAFA</color>
+    <color name="d_surface">#FFFFFF</color>
+    <color name="d_surface_subtle">#F4F4F4</color>
+    <color name="d_fg">#0D0D0D</color>
+    <color name="d_fg_muted">#6B6B6B</color>
+    <color name="d_border">#E5E5E5</color>
+    <color name="d_border_strong">#858585</color>
+    <color name="d_primary">#0A0A0A</color>
+    <color name="d_on_primary">#FFFFFF</color>
+    <color name="d_danger">#B91C1C</color>
+    <color name="d_danger_fill">#DC2626</color>
+    <color name="d_on_danger">#FFFFFF</color>
+    <color name="d_danger_subtle">#FEE2E2</color>
+    <color name="d_signal">#EF4444</color>
+    <color name="d_focus">#0A0A0A</color>
+
+    <!-- Widget aliases (v1) -->
+    <color name="widget_background">@color/d_surface</color>
+    <color name="widget_text_primary">@color/d_fg</color>
+    <color name="widget_text_secondary">@color/d_fg_muted</color>
     <color name="widget_accent">#0A0A0A</color>
     <color name="widget_secondary">#525252</color>
-    <color name="widget_recording">#EF4444</color>
+    <color name="widget_recording">@color/d_signal</color>
 </resources>
