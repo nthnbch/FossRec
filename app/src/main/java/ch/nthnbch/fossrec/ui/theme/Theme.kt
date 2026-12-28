@@ -97,10 +97,10 @@ val InterFamily = FontFamily(
     }
 )
 
-/** UnifrakturCook Bold, the Dominium brand/display face (`--d-font-display`). */
-val BrandFamily = FontFamily(Font(R.font.unifrakturcook_bold, FontWeight.Bold))
+/** DominiumFraktur Bold, the Dominium brand/display face (`--d-font-display`). */
+val BrandFamily = FontFamily(Font(R.font.dominiumfraktur_bold, FontWeight.Bold))
 
-/** Brand title (app name). The only place UnifrakturCook is used. */
+/** Brand title (app name). The only place DominiumFraktur is used. */
 val BrandTitle = TextStyle(fontFamily = BrandFamily, fontSize = 34.sp, lineHeight = 36.sp)
 
 /** Type scale on the Fibonacci numbers: 13 → 21 → 34 sp (×φ each step), 16 sp for running text. */

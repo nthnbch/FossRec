@@ -2,7 +2,7 @@ package ch.nthnbch.fossrec.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Dominium design tokens v2.0.0. GENERATED from tokens/dominium.tokens.json by scripts/build-tokens.mjs: do not edit by hand.
+// Dominium design tokens v2.1.0. GENERATED from tokens/dominium.tokens.json by scripts/build-tokens.mjs: do not edit by hand.
 
 /** Primitive palette: greys with zero hue, one red. Prefer [DominiumLight] / [DominiumDark]. */
 object DominiumColors {

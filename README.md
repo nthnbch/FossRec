@@ -70,7 +70,7 @@ The lock protects the app, not the files themselves (see below).
 
 In **Settings → Appearance** you can pick **Auto**, **Light** or **Dark**. Auto follows your phone's light or dark mode. You can also choose the app language: English, French, German (Deutsch), Italian (Italiano), Spanish (Español), or your phone's language.
 
-The look follows the [Dominium design system](https://github.com/nthnbch/dominium_design-system): a pure black-and-white palette, Inter for text, the UnifrakturCook face for the FossRec title, and sizes based on the golden ratio.
+The look follows the [Dominium design system](https://github.com/nthnbch/dominium_design-system): a pure black-and-white palette, Inter for text, the DominiumFraktur face for the FossRec title, and sizes based on the golden ratio.
 
 ### List refresh and swipe to delete
 
@@ -123,7 +123,7 @@ No storage, location or contacts permission is requested.
 - Kotlin
 - Jetpack Compose (Material 3)
 - Android native (no third-party SDKs)
-- Fonts: Inter and UnifrakturCook (both under the SIL Open Font License)
+- Fonts: Inter and DominiumFraktur (both under the SIL Open Font License)
 - Gradle Kotlin DSL
 
 Sizes and spacing follow the golden ratio (Fibonacci scale: 5 · 8 · 13 · 21 · 34 · 55 · 89 dp). The design principles are published in [dominium_design-system](https://github.com/nthnbch/dominium_design-system).

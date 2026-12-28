@@ -3,7 +3,7 @@ package ch.nthnbch.fossrec.ui.theme
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-// Dominium design tokens v2.0.0. GENERATED from tokens/dominium.tokens.json by scripts/build-tokens.mjs: do not edit by hand.
+// Dominium design tokens v2.1.0. GENERATED from tokens/dominium.tokens.json by scripts/build-tokens.mjs: do not edit by hand.
 
 /** Fibonacci spacing and sizes: each step is ~φ times the previous one. */
 object Dimens {

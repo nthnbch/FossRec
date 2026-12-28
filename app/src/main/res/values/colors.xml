@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Dominium design tokens v2.0.0. GENERATED from tokens/dominium.tokens.json by scripts/build-tokens.mjs: do not edit by hand. -->
+<!-- Dominium design tokens v2.1.0. GENERATED from tokens/dominium.tokens.json by scripts/build-tokens.mjs: do not edit by hand. -->
 <resources>
     <color name="d_bg">#FAFAFA</color>
     <color name="d_surface">#FFFFFF</color>
