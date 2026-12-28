@@ -32,7 +32,7 @@ class LargeWidgetProvider : AppWidgetProvider() {
 
 object RecordingWidgets {
 
-    /** Redraws every FossRec widget on the home screen. Call whenever the recording state changes. */
+    /** Redraws every Recordium widget on the home screen. Call whenever the recording state changes. */
     fun refresh(context: Context) {
         val manager = AppWidgetManager.getInstance(context)
         val localized = LocaleHelper.wrap(context)

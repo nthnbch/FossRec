@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">FossRec</string>
+    <string name="app_name">Recordium</string>
     <string name="record">Record</string>
     <string name="stop">Stop</string>
     <string name="play">Play</string>
@@ -21,10 +21,10 @@
     <string name="new_name">New name</string>
     <string name="delete_confirmation">Are you sure you want to delete this recording?</string>
     <string name="recording_service_channel_name">Recording Service</string>
-    <string name="recording_service_notification_title">FossRec is recording</string>
+    <string name="recording_service_notification_title">Recordium is recording</string>
     <string name="tap_to_stop">Tap to stop or manage recording</string>
     <!-- Biometric -->
-    <string name="biometric_prompt_title">Unlock FossRec</string>
+    <string name="biometric_prompt_title">Unlock Recordium</string>
     <string name="biometric_prompt_subtitle">Use your fingerprint or PIN</string>
     <string name="biometric_description">Authenticate to access your recordings</string>
     <string name="unlock">Unlock</string>
@@ -51,8 +51,8 @@
 
     <!-- Widget -->
     <string name="widget_idle">Tap to record</string>
-    <string name="widget_mini_name">FossRec · Mini</string>
-    <string name="widget_large_name">FossRec · Large</string>
+    <string name="widget_mini_name">Recordium · Mini</string>
+    <string name="widget_large_name">Recordium · Large</string>
     <string name="widget_mini_description">One button to start and stop a recording</string>
     <string name="widget_large_description">Start, stop, pause and resume with a live timer</string>
 
@@ -61,7 +61,7 @@
     <string name="disclaimer_heading">Recording people requires their consent</string>
     <string name="disclaimer_body">In many countries it is illegal to record a conversation without the consent of the people being recorded. Laws differ from one place to another, and it is up to you to know and respect the rules that apply to you.
 
-FossRec is a tool. You alone are responsible for how you use it. The developer accepts no liability for any misuse, or for any legal consequence of recordings made with this app.</string>
+Recordium is a tool. You alone are responsible for how you use it. The developer accepts no liability for any misuse, or for any legal consequence of recordings made with this app.</string>
     <string name="disclaimer_checkbox">I have read and understood. I will only record with the consent of the people concerned.</string>
     <string name="disclaimer_continue">Continue</string>
     <string name="disclaimer_quit">Quit</string>
@@ -84,7 +84,7 @@ FossRec is a tool. You alone are responsible for how you use it. The developer a
     <string name="settings_split_note">If both are enabled, the first limit reached applies.</string>
     <string name="settings_section_security">Security &amp; privacy</string>
     <string name="settings_lock_title">Fingerprint lock</string>
-    <string name="settings_lock_body">Ask for your fingerprint, face or screen lock each time you open FossRec. Off by default. It locks again every time you leave the app.</string>
+    <string name="settings_lock_body">Ask for your fingerprint, face or screen lock each time you open Recordium. Off by default. It locks again every time you leave the app.</string>
     <string name="settings_lock_unavailable">Set up a fingerprint, face unlock or screen lock in your phone settings to use this option.</string>
     <string name="settings_local_title">100 % local</string>
     <string name="settings_local_body">No account, no tracking, and internet is only used by the optional update check and its download (off by default). Recordings stay in the app\'s private storage on your device.</string>
@@ -112,14 +112,14 @@ FossRec is a tool. You alone are responsible for how you use it. The developer a
     <string name="lock_disable_title">Turn off the lock</string>
     <string name="lock_disable_subtitle">Confirm it\'s you</string>
     <string name="settings_storage_title">Where files are kept</string>
-    <string name="settings_storage_body">Recordings and settings are stored only in FossRec\'s private folder on your phone (Android/data/ch.nthnbch.fossrec). Other apps cannot read it, nothing is backed up or uploaded, and everything is deleted if you uninstall the app. Files are not encrypted: anyone who can unlock your phone and plug it into a computer can reach them.</string>
+    <string name="settings_storage_body">Recordings and settings are stored only in Recordium\'s private folder on your phone (Android/data/ch.nthnbch.fossrec). Other apps cannot read it, nothing is backed up or uploaded, and everything is deleted if you uninstall the app. Files are not encrypted: anyone who can unlock your phone and plug it into a computer can reach them.</string>
     <string name="settings_metadata_title">No metadata</string>
     <string name="settings_metadata_body">No location, no device name, no recording date inside the audio files: they are erased when a recording is saved. Only the file name (which contains the date and time) remains.</string>
     <string name="settings_permissions_title">Permissions</string>
     <string name="settings_permissions_body">Microphone: required to record. Notifications: only to show the recording in the notification bar with Pause and Stop buttons. If you refuse them, recording works exactly the same from the app and the widgets. That is all: no storage, location or contacts. Internet is requested only for the optional update check, and installing apps only when you tap Install on an update.</string>
     <string name="settings_section_updates">Updates</string>
     <string name="settings_update_title">Check for updates</string>
-    <string name="settings_update_body">Asks GitHub whether a newer release exists, each time you open FossRec. Off by default: this is the only thing in FossRec that uses the internet. Nothing is downloaded until you tap Install, and Android always asks you to confirm. Nothing about you or your recordings is sent.</string>
+    <string name="settings_update_body">Asks GitHub whether a newer release exists, each time you open Recordium. Off by default: this is the only thing in Recordium that uses the internet. Nothing is downloaded until you tap Install, and Android always asks you to confirm. Nothing about you or your recordings is sent.</string>
     <string name="update_check">Check now</string>
     <string name="update_checking">Checking…</string>
     <string name="update_uptodate">Up to date</string>
@@ -128,13 +128,17 @@ FossRec is a tool. You alone are responsible for how you use it. The developer a
     <string name="update_install">Download and install</string>
     <string name="update_downloading">Downloading… %1$d %%</string>
     <string name="update_downloading_unknown">Downloading…</string>
-    <string name="update_permission">Allow FossRec to install apps, then tap again.</string>
+    <string name="update_permission">Allow Recordium to install apps, then tap again.</string>
     <string name="update_download_error">Download failed</string>
     <string name="settings_changelog_title">What\'s new</string>
-    <string name="settings_changelog_body">See the release notes of FossRec.</string>
+    <string name="settings_changelog_body">See the release notes of Recordium.</string>
     <string name="settings_changelog">What\'s new</string>
     <string name="changelog_current">Installed</string>
 
+    <string-array name="changelog_3_7">
+        <item>FossRec is now called Recordium. Your recordings and settings are kept.</item>
+        <item>New app icon: R</item>
+    </string-array>
     <string-array name="changelog_3_6">
         <item>New lettering: the title is set in DominiumFraktur, a blackletter with one crack in every letter.</item>
         <item>New app icon in the same lettering.</item>

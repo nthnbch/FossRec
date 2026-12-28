@@ -85,7 +85,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
         if (_download.value is UpdateDownload.Downloading) return
         val app = getApplication<Application>()
         if (!UpdateChecker.canInstall(app)) {
-            // First let the user allow FossRec to install apps; they tap the button again when back.
+            // First let the user allow Recordium to install apps; they tap the button again when back.
             _download.value = UpdateDownload.NeedsPermission
             UpdateChecker.requestInstallPermission(app)
             return

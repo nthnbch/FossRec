@@ -27,7 +27,7 @@ import ch.nthnbch.fossrec.widget.RecordingWidgets
 import ch.nthnbch.fossrec.ui.DisclaimerScreen
 import ch.nthnbch.fossrec.ui.LockScreen
 import ch.nthnbch.fossrec.ui.MainScreen
-import ch.nthnbch.fossrec.ui.theme.FossRecTheme
+import ch.nthnbch.fossrec.ui.theme.RecordiumTheme
 
 /**
  * Gate order: legal notice (first launch only) → optional biometric / device-credential lock → app.
@@ -79,7 +79,7 @@ class MainActivity : FragmentActivity() {
                 }
             }
 
-            FossRecTheme(darkTheme = darkTheme) {
+            RecordiumTheme(darkTheme = darkTheme) {
                 val accepted by disclaimerAccepted
                 val authenticated by isAuthenticated
                 val error by authError

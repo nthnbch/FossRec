@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">FossRec</string>
+    <string name="app_name">Recordium</string>
     <string name="record">Registra</string>
     <string name="stop">Stop</string>
     <string name="play">Riproduci</string>
@@ -21,9 +21,9 @@
     <string name="new_name">Nuovo nome</string>
     <string name="delete_confirmation">Vuoi davvero eliminare questa registrazione?</string>
     <string name="recording_service_channel_name">Servizio di registrazione</string>
-    <string name="recording_service_notification_title">FossRec sta registrando</string>
+    <string name="recording_service_notification_title">Recordium sta registrando</string>
     <string name="tap_to_stop">Tocca per fermare o gestire la registrazione</string>
-    <string name="biometric_prompt_title">Sblocca FossRec</string>
+    <string name="biometric_prompt_title">Sblocca Recordium</string>
     <string name="biometric_prompt_subtitle">Usa l’impronta digitale o il PIN</string>
     <string name="biometric_description">Autenticati per accedere alle tue registrazioni</string>
     <string name="unlock">Sblocca</string>
@@ -45,15 +45,15 @@
     <string name="delete_all">Elimina tutto</string>
     <string name="linked_parts">Registrazioni collegate</string>
     <string name="widget_idle">Tocca per registrare</string>
-    <string name="widget_mini_name">FossRec · Mini</string>
-    <string name="widget_large_name">FossRec · Grande</string>
+    <string name="widget_mini_name">Recordium · Mini</string>
+    <string name="widget_large_name">Recordium · Grande</string>
     <string name="widget_mini_description">Un pulsante per avviare e fermare una registrazione</string>
     <string name="widget_large_description">Avvia, ferma, metti in pausa e riprendi con un timer in tempo reale</string>
     <string name="disclaimer_title">Prima di iniziare</string>
     <string name="disclaimer_heading">Registrare delle persone richiede il loro consenso</string>
     <string name="disclaimer_body">In molti paesi è illegale registrare una conversazione senza il consenso delle persone registrate. Le leggi variano da un luogo all’altro e sta a te conoscere e rispettare le regole che ti riguardano.
 
-FossRec è uno strumento. Sei l’unico responsabile del modo in cui lo usi. Lo sviluppatore non accetta alcuna responsabilità per un uso improprio o per le conseguenze legali delle registrazioni fatte con questa app.</string>
+Recordium è uno strumento. Sei l’unico responsabile del modo in cui lo usi. Lo sviluppatore non accetta alcuna responsabilità per un uso improprio o per le conseguenze legali delle registrazioni fatte con questa app.</string>
     <string name="disclaimer_checkbox">Ho letto e capito. Registrerò solo con il consenso delle persone interessate.</string>
     <string name="disclaimer_continue">Continua</string>
     <string name="disclaimer_quit">Esci</string>
@@ -74,7 +74,7 @@ FossRec è uno strumento. Sei l’unico responsabile del modo in cui lo usi. Lo 
     <string name="settings_split_note">Se entrambe sono attive, vale il primo limite raggiunto.</string>
     <string name="settings_section_security">Sicurezza e privacy</string>
     <string name="settings_lock_title">Blocco con impronta digitale</string>
-    <string name="settings_lock_body">Chiede impronta digitale, volto o blocco schermo ogni volta che apri FossRec. Disattivato per impostazione predefinita. Si blocca di nuovo ogni volta che esci dall’app.</string>
+    <string name="settings_lock_body">Chiede impronta digitale, volto o blocco schermo ogni volta che apri Recordium. Disattivato per impostazione predefinita. Si blocca di nuovo ogni volta che esci dall’app.</string>
     <string name="settings_lock_unavailable">Configura un’impronta digitale, lo sblocco con il volto o un blocco schermo nelle impostazioni del telefono per usare questa opzione.</string>
     <string name="settings_local_title">100 % locale</string>
     <string name="settings_local_body">Nessun account, nessun tracciamento, e internet è usato solo dalla ricerca di aggiornamenti opzionale e dal relativo download (disattivata per impostazione predefinita). Le registrazioni restano nell’archivio privato dell’app sul tuo dispositivo.</string>
@@ -102,14 +102,14 @@ FossRec è uno strumento. Sei l’unico responsabile del modo in cui lo usi. Lo 
     <string name="lock_disable_title">Disattiva il blocco</string>
     <string name="lock_disable_subtitle">Conferma che sei tu</string>
     <string name="settings_storage_title">Dove sono conservati i file</string>
-    <string name="settings_storage_body">Le registrazioni e le impostazioni sono salvate solo nella cartella privata di FossRec sul telefono (Android/data/ch.nthnbch.fossrec). Le altre app non possono leggerla, nulla viene salvato in backup né caricato, e tutto viene eliminato se disinstalli l’app. I file non sono cifrati: chiunque possa sbloccare il telefono e collegarlo a un computer può accedervi.</string>
+    <string name="settings_storage_body">Le registrazioni e le impostazioni sono salvate solo nella cartella privata di Recordium sul telefono (Android/data/ch.nthnbch.fossrec). Le altre app non possono leggerla, nulla viene salvato in backup né caricato, e tutto viene eliminato se disinstalli l’app. I file non sono cifrati: chiunque possa sbloccare il telefono e collegarlo a un computer può accedervi.</string>
     <string name="settings_metadata_title">Nessun metadato</string>
     <string name="settings_metadata_body">Nessuna posizione, nessun nome del dispositivo, nessuna data di registrazione nei file audio: vengono cancellati al salvataggio della registrazione. Resta solo il nome del file (che contiene data e ora).</string>
     <string name="settings_permissions_title">Autorizzazioni</string>
     <string name="settings_permissions_body">Microfono: necessario per registrare. Notifiche: solo per mostrare la registrazione nella barra delle notifiche con i pulsanti Pausa e Stop. Se le rifiuti, la registrazione funziona esattamente allo stesso modo dall’app e dai widget. Tutto qui: nessun accesso a memoria, posizione o contatti. Internet è richiesto solo per la ricerca di aggiornamenti opzionale, e l’installazione di app solo quando tocchi Installa su un aggiornamento.</string>
     <string name="settings_section_updates">Aggiornamenti</string>
     <string name="settings_update_title">Cerca aggiornamenti</string>
-    <string name="settings_update_body">Chiede a GitHub se esiste una versione più recente, a ogni apertura di FossRec. Disattivato per impostazione predefinita: è l’unica cosa in FossRec che usa internet. Il download avviene solo quando tocchi Installa e Android chiede sempre conferma. Nulla su di te o sulle tue registrazioni viene inviato.</string>
+    <string name="settings_update_body">Chiede a GitHub se esiste una versione più recente, a ogni apertura di Recordium. Disattivato per impostazione predefinita: è l’unica cosa in Recordium che usa internet. Il download avviene solo quando tocchi Installa e Android chiede sempre conferma. Nulla su di te o sulle tue registrazioni viene inviato.</string>
     <string name="update_check">Controlla ora</string>
     <string name="update_checking">Controllo…</string>
     <string name="update_uptodate">Aggiornato</string>
@@ -118,13 +118,17 @@ FossRec è uno strumento. Sei l’unico responsabile del modo in cui lo usi. Lo 
     <string name="update_install">Scarica e installa</string>
     <string name="update_downloading">Download in corso… %1$d %%</string>
     <string name="update_downloading_unknown">Download in corso…</string>
-    <string name="update_permission">Consenti a FossRec di installare app, poi tocca di nuovo.</string>
+    <string name="update_permission">Consenti a Recordium di installare app, poi tocca di nuovo.</string>
     <string name="update_download_error">Download non riuscito</string>
     <string name="settings_changelog_title">Novità</string>
-    <string name="settings_changelog_body">Consulta le note di versione di FossRec.</string>
+    <string name="settings_changelog_body">Consulta le note di versione di Recordium.</string>
     <string name="settings_changelog">Novità</string>
     <string name="changelog_current">Installata</string>
 
+    <string-array name="changelog_3_7">
+        <item>FossRec ora si chiama Recordium. Registrazioni e impostazioni vengono conservate.</item>
+        <item>Nuova icona: R</item>
+    </string-array>
     <string-array name="changelog_3_6">
         <item>Nuovo carattere: il titolo è in DominiumFraktur, un gotico con una crepa in ogni lettera.</item>
         <item>Nuova icona dell\u2019app con lo stesso carattere.</item>

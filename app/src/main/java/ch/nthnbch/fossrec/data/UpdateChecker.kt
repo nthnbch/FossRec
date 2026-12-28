@@ -19,7 +19,7 @@ import java.net.URL
  */
 object UpdateChecker {
 
-    private const val API = "https://api.github.com/repos/nthnbch/FossRec/releases/latest"
+    private const val API = "https://api.github.com/repos/nthnbch/Recordium/releases/latest"
 
     data class Release(val version: String, val pageUrl: String, val apkUrl: String?)
 
@@ -60,7 +60,7 @@ object UpdateChecker {
     suspend fun download(context: Context, release: Release, onProgress: (Int) -> Unit): File = withContext(Dispatchers.IO) {
         val url = requireNotNull(release.apkUrl) { "No APK in this release" }
         val dir = File(context.cacheDir, "updates").apply { deleteRecursively(); mkdirs() }
-        val file = File(dir, "FossRec-${release.version}.apk")
+        val file = File(dir, "Recordium-${release.version}.apk")
         val conn = open(url).apply { readTimeout = 30_000 }
         try {
             check(conn.responseCode == 200) { "HTTP ${conn.responseCode}" }
@@ -88,7 +88,7 @@ object UpdateChecker {
 
     fun canInstall(context: Context): Boolean = context.packageManager.canRequestPackageInstalls()
 
-    /** Sends the user to the "install unknown apps" switch of FossRec. */
+    /** Sends the user to the "install unknown apps" switch of Recordium. */
     fun requestInstallPermission(context: Context) {
         context.startActivity(
             Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:${context.packageName}"))

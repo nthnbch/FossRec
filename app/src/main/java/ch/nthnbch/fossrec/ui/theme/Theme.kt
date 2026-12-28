@@ -127,7 +127,7 @@ private val FossShapes = Shapes(
 )
 
 @Composable
-fun FossRecTheme(
+fun RecordiumTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     // Off by default: the Dominium palette replaces the wallpaper-derived colours.
     dynamicColor: Boolean = false,

@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="docs/logo.png" alt="FossRec logo" width="120"/>
+  <img src="docs/logo.png" alt="Recordium logo" width="120"/>
 </p>
 
-<h1 align="center">FossRec</h1>
+<h1 align="center">Recordium</h1>
 
 A minimal, private Android audio recorder. No internet use by default. No accounts. No bullshit.
 
 <table align="center">
   <tr>
-    <td align="center"><img src="docs/lightmode.png" alt="FossRec, light mode" width="250"/><br/><sub>Light mode</sub></td>
-    <td align="center"><img src="docs/darkmode.png" alt="FossRec, dark mode" width="250"/><br/><sub>Dark mode</sub></td>
-    <td align="center"><img src="docs/widget.png" alt="FossRec widgets: mini and large" width="250"/><br/><sub>Mini and large widgets</sub></td>
+    <td align="center"><img src="docs/lightmode.png" alt="Recordium, light mode" width="250"/><br/><sub>Light mode</sub></td>
+    <td align="center"><img src="docs/darkmode.png" alt="Recordium, dark mode" width="250"/><br/><sub>Dark mode</sub></td>
+    <td align="center"><img src="docs/widget.png" alt="Recordium widgets: mini and large" width="250"/><br/><sub>Mini and large widgets</sub></td>
   </tr>
 </table>
 
@@ -21,7 +21,7 @@ A minimal, private Android audio recorder. No internet use by default. No accoun
 **Recording people without their consent is illegal in many countries.**
 Laws on recording conversations vary from one place to another, and it is *your* responsibility to know and respect the rules that apply to you.
 
-FossRec is only a tool. You alone are responsible for how you use it. The developer accepts **no liability** for any misuse of the app or for any legal consequence of recordings made with it.
+Recordium is only a tool. You alone are responsible for how you use it. The developer accepts **no liability** for any misuse of the app or for any legal consequence of recordings made with it.
 
 For this reason, the app shows this notice on first launch. You must tick *"I have read and understood"* to continue — otherwise the app closes.
 
@@ -47,7 +47,7 @@ All options live in **Settings** (gear icon, top right).
 
 ### Automatic split
 
-Some speech-to-text tools reject files above 100 MB, or work better on shorter ones. In **Settings → Recording** you can have FossRec cut a recording into several files, without ever stopping it:
+Some speech-to-text tools reject files above 100 MB, or work better on shorter ones. In **Settings → Recording** you can have Recordium cut a recording into several files, without ever stopping it:
 
 | Option | Presets |
 |---|---|
@@ -62,7 +62,7 @@ Some speech-to-text tools reject files above 100 MB, or work better on shorter o
 
 ### Fingerprint lock (optional)
 
-Off by default. Turn it on in **Settings → Security & privacy**: FossRec then asks for your fingerprint, face unlock or screen lock each time you open it, and locks again every time you leave it. Turning it **off** also asks for your fingerprint, so nobody else can remove it. The option is only available if your phone has a fingerprint, face unlock or screen lock set up.
+Off by default. Turn it on in **Settings → Security & privacy**: Recordium then asks for your fingerprint, face unlock or screen lock each time you open it, and locks again every time you leave it. Turning it **off** also asks for your fingerprint, so nobody else can remove it. The option is only available if your phone has a fingerprint, face unlock or screen lock set up.
 
 The lock protects the app, not the files themselves (see below).
 
@@ -70,7 +70,7 @@ The lock protects the app, not the files themselves (see below).
 
 In **Settings → Appearance** you can pick **Auto**, **Light** or **Dark**. Auto follows your phone's light or dark mode. You can also choose the app language: English, French, German (Deutsch), Italian (Italiano), Spanish (Español), or your phone's language.
 
-The look follows the [Dominium design system](https://github.com/nthnbch/dominium_design-system): a pure black-and-white palette, Inter for text, the DominiumFraktur face for the FossRec title, and sizes based on the golden ratio.
+The look follows the [Dominium design system](https://github.com/nthnbch/dominium_design-system): a pure black-and-white palette, Inter for text, the DominiumFraktur face for the Recordium title, and sizes based on the golden ratio.
 
 ### List refresh and swipe to delete
 
@@ -81,8 +81,8 @@ The look follows the [Dominium design system](https://github.com/nthnbch/dominiu
 
 Add them from your launcher's widget picker:
 
-- **FossRec · Mini** (1×1): one button to start / stop, with a small timer while recording.
-- **FossRec · Large** (4×2): big timer, status, **pause / resume** and start / stop.
+- **Recordium · Mini** (1×1): one button to start / stop, with a small timer while recording.
+- **Recordium · Large** (4×2): big timer, status, **pause / resume** and start / stop.
 
 The first time, or if the microphone permission is missing, the record button opens the app instead so you can grant it. Starting a recording from a widget does not unlock the app: if the lock is enabled you still need it to see or play recordings.
 
@@ -90,20 +90,20 @@ The first time, or if the microphone permission is missing, the record button op
 
 ### What is stored, and where
 
-- **Recordings** are stored in the app's private folder: `Android/data/ch.nthnbch.fossrec/files/`. Other apps cannot read it, and the app has no storage permission. It is removed when you uninstall FossRec — **share or copy a recording before uninstalling** if you want to keep it.
+- **Recordings** are stored in the app's private folder: `Android/data/ch.nthnbch.fossrec/files/`. Other apps cannot read it, and the app has no storage permission. It is removed when you uninstall Recordium — **share or copy a recording before uninstalling** if you want to keep it.
 - **Settings** (split, theme, language, lock) are stored in the app's private preferences. Nothing else is stored: no history, no analytics, no logs.
 - **Nothing leaves the phone.** The only network access is the optional update check (below, off by default), and Android backups are disabled, so nothing is copied to the cloud either.
 - **Files are not encrypted.** The fingerprint lock only protects the app screen. Someone who can unlock your phone and connect it to a computer can still reach the files.
 
 ### Update check and in-app update (optional)
 
-Off by default. Turn it on in **Settings → Updates**: FossRec then asks `api.github.com` for the latest release each time you open it, and shows a banner if a newer version exists. Tap **Download and install**: the signed APK is downloaded from the GitHub release (with a progress indicator) and handed to Android's installer, which always asks you to confirm. The first time, Android sends you to a switch to allow FossRec to install apps. Nothing is downloaded until you tap, the requests contain no identifier, and nothing about your recordings is sent. Updates are signed with the same key, so they install over your current version and keep your recordings.
+Off by default. Turn it on in **Settings → Updates**: Recordium then asks `api.github.com` for the latest release each time you open it, and shows a banner if a newer version exists. Tap **Download and install**: the signed APK is downloaded from the GitHub release (with a progress indicator) and handed to Android's installer, which always asks you to confirm. The first time, Android sends you to a switch to allow Recordium to install apps. Nothing is downloaded until you tap, the requests contain no identifier, and nothing about your recordings is sent. Updates are signed with the same key, so they install over your current version and keep your recordings.
 
 **Settings → Updates → What's new** shows the release notes of every version inside the app, in your language, without internet.
 
 ### No metadata in the audio files
 
-FossRec never requests location access and never writes GPS data. Android's recorder does embed a creation date and the Android version inside M4A files; FossRec **erases both** as soon as a recording is saved (the audio itself is not touched). What remains is the file name, which contains the recording date and time (`Recording_YYYYMMDD_HHMMSS`), and the file's modification date on your phone. Rename a file before sharing it if that matters to you.
+Recordium never requests location access and never writes GPS data. Android's recorder does embed a creation date and the Android version inside M4A files; Recordium **erases both** as soon as a recording is saved (the audio itself is not touched). What remains is the file name, which contains the recording date and time (`Recording_YYYYMMDD_HHMMSS`), and the file's modification date on your phone. Rename a file before sharing it if that matters to you.
 
 ### Permissions
 

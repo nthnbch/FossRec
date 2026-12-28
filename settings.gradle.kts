@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "FossRec"
+rootProject.name = "Recordium"
 include(":app")
