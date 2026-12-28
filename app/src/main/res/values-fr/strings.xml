@@ -135,6 +135,11 @@ FossRec est un outil. Vous seul êtes responsable de l\'usage que vous en faites
     <string name="settings_changelog">Nouveautés</string>
     <string name="changelog_current">Installée</string>
 
+    <string-array name="changelog_3_6">
+        <item>Nouvelle écriture : le titre est en DominiumFraktur, une gothique avec une faille dans chaque lettre.</item>
+        <item>Nouvelle icône d\'application, dans la même écriture.</item>
+        <item>Textes et contours plus lisibles (contraste WCAG AA).</item>
+    </string-array>
     <string-array name="changelog_3_5">
         <item>Mise à jour dans l\'application : quand une nouvelle version existe, téléchargez et installez-la en un geste. Android demande toujours confirmation.</item>
         <item>Notes de version dans l\'application : Réglages → Nouveautés.</item>
