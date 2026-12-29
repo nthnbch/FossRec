@@ -97,7 +97,6 @@ Recordium ist ein Werkzeug. Du allein bist für dessen Verwendung verantwortlich
     <string name="settings_section_legal">Rechtliches</string>
     <string name="settings_legal_title">Aufnahme und Einwilligung</string>
     <string name="settings_legal_body">Personen ohne ihre Einwilligung aufzunehmen ist in vielen Ländern verboten. Tippen, um den vollständigen Hinweis zu lesen.</string>
-    <string name="settings_section_about">Info</string>
     <string name="settings_version">Version %1$s</string>
     <string name="lock_disable_title">Sperre ausschalten</string>
     <string name="lock_disable_subtitle">Bestätige, dass du es bist</string>
@@ -125,6 +124,9 @@ Recordium ist ein Werkzeug. Du allein bist für dessen Verwendung verantwortlich
     <string name="settings_changelog">Neuigkeiten</string>
     <string name="changelog_current">Installiert</string>
 
+    <string-array name="changelog_3_9">
+        <item>Neue Einstellungsseite: übersichtlichere Karten, alle Optionen auf einen Blick.</item>
+    </string-array>
     <string-array name="changelog_3_7">
         <item>FossRec heißt jetzt Recordium. Aufnahmen und Einstellungen bleiben erhalten.</item>
         <item>Neues App-Symbol: R</item>

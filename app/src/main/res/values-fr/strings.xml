@@ -107,7 +107,6 @@ Recordium est un outil. Vous seul êtes responsable de l\'usage que vous en fait
     <string name="settings_section_legal">Mentions légales</string>
     <string name="settings_legal_title">Enregistrement et consentement</string>
     <string name="settings_legal_body">Enregistrer des personnes sans leur consentement est illégal dans de nombreux pays. Touchez pour lire l\'avis complet.</string>
-    <string name="settings_section_about">À propos</string>
     <string name="settings_version">Version %1$s</string>
     <string name="lock_disable_title">Désactiver le verrouillage</string>
     <string name="lock_disable_subtitle">Confirmez que c\'est bien vous</string>
@@ -135,6 +134,9 @@ Recordium est un outil. Vous seul êtes responsable de l\'usage que vous en fait
     <string name="settings_changelog">Nouveautés</string>
     <string name="changelog_current">Installée</string>
 
+    <string-array name="changelog_3_9">
+        <item>Nouvelle page de réglages : des cartes plus claires, avec toutes les options visibles d\'un coup d\'œil.</item>
+    </string-array>
     <string-array name="changelog_3_7">
         <item>FossRec s\'appelle maintenant Recordium. Enregistrements et réglages sont conservés.</item>
         <item>Nouvelle icône : R</item>

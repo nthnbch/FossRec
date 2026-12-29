@@ -107,7 +107,6 @@ Recordium is a tool. You alone are responsible for how you use it. The developer
     <string name="settings_section_legal">Legal</string>
     <string name="settings_legal_title">Recording and consent</string>
     <string name="settings_legal_body">Recording people without their consent is illegal in many countries. Tap to read the full notice.</string>
-    <string name="settings_section_about">About</string>
     <string name="settings_version">Version %1$s</string>
     <string name="lock_disable_title">Turn off the lock</string>
     <string name="lock_disable_subtitle">Confirm it\'s you</string>
@@ -135,6 +134,9 @@ Recordium is a tool. You alone are responsible for how you use it. The developer
     <string name="settings_changelog">What\'s new</string>
     <string name="changelog_current">Installed</string>
 
+    <string-array name="changelog_3_9">
+        <item>New settings page: clearer cards, with every option visible at a glance.</item>
+    </string-array>
     <string-array name="changelog_3_7">
         <item>FossRec is now called Recordium. Your recordings and settings are kept.</item>
         <item>New app icon: R</item>
