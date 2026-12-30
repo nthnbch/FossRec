@@ -7,43 +7,39 @@ import android.provider.Settings
 import androidx.core.content.FileProvider
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.json.JSONObject
 import java.io.File
 import java.net.HttpURLConnection
 import java.net.URL
 
 /**
  * Looks for a newer release on GitHub, downloads its APK and hands it to the system installer.
- * Only used when the user turned update checks on; nothing but a plain GET request is sent, and Android
+ * Only used when the user turned update checks on; nothing but a plain request is sent, and Android
  * always asks for confirmation before installing (a silent update is not possible for a normal app).
  */
 object UpdateChecker {
 
-    private const val API = "https://api.github.com/repos/nthnbch/Recordium/releases/latest"
+    private const val REPO = "https://github.com/nthnbch/Recordium"
 
-    data class Release(val version: String, val pageUrl: String, val apkUrl: String?)
+    data class Release(val version: String, val apkUrl: String)
 
-    /** The newest published release, or null when it cannot be read. */
+    /**
+     * The newest published release, or null when it cannot be read. GitHub's public page answers with a redirect to the newest
+     * version. Its API would say the same, but allows only 60 requests an hour for a whole home network.
+     */
     suspend fun latest(): Release? = withContext(Dispatchers.IO) {
         runCatching {
-            val conn = open(API).apply { setRequestProperty("Accept", "application/vnd.github+json") }
+            val conn = open("$REPO/releases/latest").apply { instanceFollowRedirects = false; requestMethod = "HEAD" }
             try {
-                if (conn.responseCode != 200) return@runCatching null
-                val json = JSONObject(conn.inputStream.bufferedReader().use { it.readText() })
-                val assets = json.optJSONArray("assets")
-                val apk = assets?.let { a ->
-                    (0 until a.length()).map { a.getJSONObject(it) }.firstOrNull { it.getString("name").endsWith(".apk") }
-                }
-                Release(
-                    json.getString("tag_name").removePrefix("v"),
-                    json.getString("html_url"),
-                    apk?.getString("browser_download_url")
-                )
+                versionIn(conn.getHeaderField("Location"))?.let { Release(it, "$REPO/releases/download/v$it/Recordium-$it.apk") }
             } finally {
                 conn.disconnect()
             }
         }.getOrNull()
     }
+
+    /** "…/releases/tag/v1.2.3" → "1.2.3"; null for anything else. */
+    internal fun versionIn(location: String?): String? =
+        location?.substringAfter("/releases/tag/", "")?.removePrefix("v")?.takeIf { it.matches(Regex("[0-9][0-9A-Za-z.-]*")) }
 
     fun isNewer(remote: String, current: String): Boolean {
         fun parts(v: String) = v.split('.', '-').map { it.toIntOrNull() ?: 0 }
@@ -58,10 +54,9 @@ object UpdateChecker {
 
     /** Downloads the release APK to the app cache, reporting progress as 0..100 (or -1 when the size is unknown). */
     suspend fun download(context: Context, release: Release, onProgress: (Int) -> Unit): File = withContext(Dispatchers.IO) {
-        val url = requireNotNull(release.apkUrl) { "No APK in this release" }
         val dir = File(context.cacheDir, "updates").apply { deleteRecursively(); mkdirs() }
         val file = File(dir, "Recordium-${release.version}.apk")
-        val conn = open(url).apply { readTimeout = 30_000 }
+        val conn = open(release.apkUrl).apply { readTimeout = 30_000 }
         try {
             check(conn.responseCode == 200) { "HTTP ${conn.responseCode}" }
             val total = conn.contentLengthLong

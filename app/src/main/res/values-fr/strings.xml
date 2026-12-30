@@ -117,6 +117,9 @@ Recordium est un outil. Vous seul êtes responsable de l\'usage que vous en fait
     <string name="settings_changelog">Nouveautés</string>
     <string name="changelog_current">Installée</string>
 
+    <string-array name="changelog_3_12">
+        <item>La recherche de mise à jour n’affiche plus « GitHub est inaccessible » quand le quota horaire de GitHub est atteint</item>
+    </string-array>
     <string-array name="changelog_3_11">
         <item>Nouveau : une notification quand une nouvelle version sort, si la recherche automatique est activée</item>
         <item>Page Réglages réorganisée : même ordre, mêmes boutons et mêmes mots dans toutes les apps Dominium</item>

@@ -97,7 +97,7 @@ The first time, or if the microphone permission is missing, the record button op
 
 ### Update check and in-app update (optional)
 
-Off by default. Turn it on in **Settings → Updates**: Recordium then asks `api.github.com` for the latest release once a day and each time you open it, and shows a notification and a banner if a newer version exists. Tap **Download and install**: the signed APK is downloaded from the GitHub release (with a progress indicator) and handed to Android's installer, which always asks you to confirm. The first time, Android sends you to a switch to allow Recordium to install apps. Nothing is downloaded until you tap, the requests contain no identifier, and nothing about your recordings is sent. Updates are signed with the same key, so they install over your current version and keep your recordings.
+Off by default. Turn it on in **Settings → Updates**: Recordium then asks `github.com` for the latest release once a day and each time you open it, and shows a notification and a banner if a newer version exists. Tap **Download and install**: the signed APK is downloaded from the GitHub release (with a progress indicator) and handed to Android's installer, which always asks you to confirm. The first time, Android sends you to a switch to allow Recordium to install apps. Nothing is downloaded until you tap, the requests contain no identifier, and nothing about your recordings is sent. Updates are signed with the same key, so they install over your current version and keep your recordings.
 
 **Settings → Updates → What's new** shows the release notes of every version inside the app, in your language, without internet.
 
@@ -112,7 +112,7 @@ Recordium never requests location access and never writes GPS data. Android's re
 | **Microphone** | Required to record audio | You cannot record |
 | **Notifications** | Show the recording in the notification bar, with Pause / Stop buttons, and announce a new version if the automatic check is on | Recording works exactly the same, controlled from the app and the widgets |
 | Foreground service (microphone) | Keep recording when the screen is off (granted automatically, no prompt) | — |
-| Internet | Only for the optional update check (one plain request to the GitHub API) and, when you tap Install, the download of the new APK. Off by default; nothing about you is sent | Everything else works the same |
+| Internet | Only for the optional update check (one plain request to github.com) and, when you tap Install, the download of the new APK. Off by default; nothing about you is sent | Everything else works the same |
 | Install apps | Only to install a downloaded update, when you tap **Download and install** (Android asks you to allow it) | Update from the GitHub release page instead |
 | Network state, start at boot | Only for the daily update check, when it is on (granted automatically, no prompt) | — |
 | Biometric | Only for the optional lock (granted automatically, no prompt) | — |

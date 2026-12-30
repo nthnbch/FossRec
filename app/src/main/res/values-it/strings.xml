@@ -107,6 +107,9 @@ Recordium è uno strumento. Sei l’unico responsabile del modo in cui lo usi. L
     <string name="settings_changelog">Novità</string>
     <string name="changelog_current">Installata</string>
 
+    <string-array name="changelog_3_12">
+        <item>La ricerca di aggiornamenti non fallisce più quando il limite orario di GitHub è esaurito</item>
+    </string-array>
     <string-array name="changelog_3_11">
         <item>Novità: una notifica quando esce una nuova versione, se attivi la ricerca automatica</item>
         <item>Impostazioni riorganizzate: stesso ordine, stessi pulsanti e stesse parole in tutte le app Dominium</item>

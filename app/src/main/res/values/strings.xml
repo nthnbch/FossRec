@@ -117,6 +117,9 @@ Recordium is a tool. You alone are responsible for how you use it. The developer
     <string name="settings_changelog">What\'s new</string>
     <string name="changelog_current">Installed</string>
 
+    <string-array name="changelog_3_12">
+        <item>The update check no longer fails with “Could not reach GitHub” when GitHub’s hourly limit is used up</item>
+    </string-array>
     <string-array name="changelog_3_11">
         <item>New: a notification when a new version is out, if you turn the automatic check on</item>
         <item>Settings page reorganised: the same order, buttons and words in every Dominium app</item>
