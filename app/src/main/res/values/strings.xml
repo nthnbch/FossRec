@@ -72,41 +72,27 @@ Recordium is a tool. You alone are responsible for how you use it. The developer
     <string name="back">Back</string>
     <string name="settings_section_recording">Recording</string>
     <string name="settings_format_title">Format</string>
-    <string name="settings_format_body">M4A (AAC, 192 kbps, 44.1 kHz). Plays everywhere and works with most speech-to-text tools.</string>
-    <string name="settings_split_intro">Long recordings can be cut automatically into several files. The recording never stops: the next part starts right away, and the parts stay linked in your list.</string>
+    <string name="settings_format_body">M4A, 192 kbps. Plays everywhere</string>
     <string name="settings_split_size_title">Split by file size</string>
-    <string name="settings_split_size_body">Start a new part when a file reaches this size. Useful for tools limited to 100 MB.</string>
+    <string name="settings_split_size_body">Continues in a new file, without stopping</string>
     <string name="settings_split_duration_title">Split by duration</string>
-    <string name="settings_split_duration_body">Start a new part at a regular interval.</string>
+    <string name="settings_split_duration_body">A new file at a regular interval</string>
     <string name="settings_unit_mb">%1$d MB</string>
     <string name="settings_unit_min">%1$d min</string>
-    <string name="settings_size_estimate">About %1$d min of audio per part</string>
-    <string name="settings_split_note">If both are enabled, the first limit reached applies.</string>
-    <string name="settings_section_security">Security &amp; privacy</string>
-    <string name="settings_lock_title">Fingerprint lock</string>
-    <string name="settings_lock_body">Ask for your fingerprint, face or screen lock each time you open Recordium. Off by default. It locks again every time you leave the app.</string>
-    <string name="settings_lock_unavailable">Set up a fingerprint, face unlock or screen lock in your phone settings to use this option.</string>
+    <string name="settings_size_estimate">About %1$d min per file</string>
+    <string name="settings_split_note">The first limit reached applies</string>
+    <string name="settings_section_security">Security and privacy</string>
+    <string name="settings_lock_title">Lock the app</string>
+    <string name="settings_lock_body">Fingerprint, face or PIN each time you open it</string>
+    <string name="settings_lock_unavailable">Set a screen lock on your phone first</string>
     <string name="settings_local_title">100 % local</string>
     <string name="settings_local_body">No account, no tracking, and internet is only used by the optional update check and its download (off by default). Recordings stay in the app\'s private storage on your device.</string>
     <string name="settings_section_appearance">Appearance</string>
     <string name="settings_theme_title">Theme</string>
-    <string name="settings_theme_body">Auto follows your phone\'s light or dark mode.</string>
-    <string name="theme_auto">Auto</string>
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>
     <string name="settings_language_title">Language</string>
-    <string name="settings_language_body">Choose the language of the app, or follow your phone.</string>
-    <string name="language_system">Phone default</string>
-    <string name="settings_section_tips">Tips</string>
-    <string name="settings_refresh_title">List refresh</string>
-    <string name="settings_refresh_body">When you stop a recording, the list refreshes by itself and the new recording appears at the top.</string>
-    <string name="settings_swipe_title">Swipe to delete</string>
-    <string name="settings_swipe_body">Swipe a recording left or right to delete it. You always get a confirmation first.</string>
-    <string name="settings_widget_title">Home-screen widget</string>
-    <string name="settings_widget_body">Add the Mini widget (one button) or the Large widget (timer, pause and resume) from your launcher.</string>
-    <string name="settings_section_legal">Legal</string>
     <string name="settings_legal_title">Recording and consent</string>
-    <string name="settings_legal_body">Recording people without their consent is illegal in many countries. Tap to read the full notice.</string>
     <string name="settings_version">Version %1$s</string>
     <string name="lock_disable_title">Turn off the lock</string>
     <string name="lock_disable_subtitle">Confirm it\'s you</string>
@@ -115,11 +101,10 @@ Recordium is a tool. You alone are responsible for how you use it. The developer
     <string name="settings_metadata_title">No metadata</string>
     <string name="settings_metadata_body">No location, no device name, no recording date inside the audio files: they are erased when a recording is saved. Only the file name (which contains the date and time) remains.</string>
     <string name="settings_permissions_title">Permissions</string>
-    <string name="settings_permissions_body">Microphone: required to record. Notifications: only to show the recording in the notification bar with Pause and Stop buttons. If you refuse them, recording works exactly the same from the app and the widgets. That is all: no storage, location or contacts. Internet is requested only for the optional update check, and installing apps only when you tap Install on an update.</string>
+    <string name="settings_permissions_body">Microphone: required to record. Notifications: to show the recording in the notification bar with Pause and Stop buttons, and to announce a new version if you turned the automatic check on. If you refuse them, recording works exactly the same from the app and the widgets. That is all: no storage, location or contacts. Internet is requested only for the optional update check, and installing apps only when you tap Install on an update.</string>
     <string name="settings_section_updates">Updates</string>
-    <string name="settings_update_title">Check for updates</string>
-    <string name="settings_update_body">Asks GitHub whether a newer release exists, each time you open Recordium. Off by default: this is the only thing in Recordium that uses the internet. Nothing is downloaded until you tap Install, and Android always asks you to confirm. Nothing about you or your recordings is sent.</string>
-    <string name="update_check">Check now</string>
+    <string name="settings_update_body">Asks GitHub whether a newer release exists, once a day and each time you open Recordium. Off by default: this is the only thing in Recordium that uses the internet. Nothing is downloaded until you tap Install, and Android always asks you to confirm. Nothing about you or your recordings is sent.</string>
+    <string name="update_check">Check for updates</string>
     <string name="update_checking">Checking…</string>
     <string name="update_uptodate">Up to date</string>
     <string name="update_version_available">Version %1$s available</string>
@@ -129,11 +114,15 @@ Recordium is a tool. You alone are responsible for how you use it. The developer
     <string name="update_downloading_unknown">Downloading…</string>
     <string name="update_permission">Allow Recordium to install apps, then tap again.</string>
     <string name="update_download_error">Download failed</string>
-    <string name="settings_changelog_title">What\'s new</string>
-    <string name="settings_changelog_body">See the release notes of Recordium.</string>
     <string name="settings_changelog">What\'s new</string>
     <string name="changelog_current">Installed</string>
 
+    <string-array name="changelog_3_11">
+        <item>New: a notification when a new version is out, if you turn the automatic check on</item>
+        <item>Settings page reorganised: the same order, buttons and words in every Dominium app</item>
+        <item>Settings texts are much shorter; the details are one tap away</item>
+        <item>Icons in the list have the same size as in the other apps</item>
+    </string-array>
     <string-array name="changelog_3_10">
         <item>Larger title, and a simpler lock screen without the padlock.</item>
     </string-array>
@@ -166,4 +155,11 @@ Recordium is a tool. You alone are responsible for how you use it. The developer
         <item>Turning the fingerprint lock off now asks for your fingerprint.</item>
         <item>Settings explain where files are stored, that no metadata is kept, and which permissions are used.</item>
     </string-array>
+    <string name="settings_system">System</string>
+    <string name="settings_privacy_title">What leaves the app</string>
+    <string name="settings_privacy_body">Nothing about your recordings</string>
+    <string name="settings_update_auto">Automatic check</string>
+    <string name="settings_update_auto_hint">A notification when a new version is out</string>
+    <string name="settings_source">Source code</string>
+    <string name="update_notice">Tap to download and install it</string>
 </resources>

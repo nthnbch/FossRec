@@ -1,6 +1,7 @@
 package ch.nthnbch.fossrec
 
 import android.content.Context
+import android.content.Intent
 import android.graphics.Color
 import android.os.Bundle
 import androidx.activity.compose.setContent
@@ -99,6 +100,12 @@ class MainActivity : FragmentActivity() {
                 }
             }
         }
+    }
+
+    /** The notification of a new version was tapped while the app was still alive: show the banner. */
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        if (disclaimerAccepted.value && intent.getBooleanExtra(UpdateJob.EXTRA_UPDATE, false)) ViewModelProvider(this)[MainViewModel::class.java].checkForUpdate()
     }
 
     override fun onStop() {

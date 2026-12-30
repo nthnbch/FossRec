@@ -100,16 +100,14 @@ fun GroupHeaderItem(header: ListRow.GroupHeader, onDeleteAll: () -> Unit, onShar
             Icon(
                 Icons.Default.Share,
                 contentDescription = stringResource(R.string.share_all),
-                tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.size(Dimens.icon)
+                tint = MaterialTheme.colorScheme.onSurfaceVariant
             )
         }
         IconButton(onClick = onDeleteAll, modifier = Modifier.size(Dimens.iconTarget)) {
             Icon(
                 Icons.Default.DeleteSweep,
                 contentDescription = stringResource(R.string.delete_all),
-                tint = MaterialTheme.colorScheme.error,
-                modifier = Modifier.size(Dimens.icon)
+                tint = MaterialTheme.colorScheme.error
             )
         }
     }
@@ -169,8 +167,7 @@ fun RecordingRow(
                     Icon(
                         Icons.Default.Delete,
                         contentDescription = null,
-                        tint = MaterialTheme.colorScheme.onErrorContainer,
-                        modifier = Modifier.size(Dimens.icon)
+                        tint = MaterialTheme.colorScheme.onErrorContainer
                     )
                 }
             }
@@ -315,7 +312,7 @@ private fun RecordingItem(
                 thickness = 1.dp
             )
 
-            // Actions — large glyphs on 55 dp touch targets
+            // Actions, on 55 dp touch targets
             Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 FilledIconButton(
                     onClick = onPlayPause,
@@ -329,8 +326,7 @@ private fun RecordingItem(
                 ) {
                     Icon(
                         imageVector = if (isPlaying) Icons.Default.Pause else Icons.Default.PlayArrow,
-                        contentDescription = stringResource(if (isPlaying) R.string.pause else R.string.play),
-                        modifier = Modifier.size(Dimens.icon)
+                        contentDescription = stringResource(if (isPlaying) R.string.pause else R.string.play)
                     )
                 }
 
@@ -352,6 +348,6 @@ private fun ActionIcon(
     onClick: () -> Unit
 ) {
     IconButton(onClick = onClick, modifier = Modifier.size(Dimens.iconTarget)) {
-        Icon(icon, contentDescription = stringResource(description), tint = tint, modifier = Modifier.size(Dimens.icon))
+        Icon(icon, contentDescription = stringResource(description), tint = tint)
     }
 }

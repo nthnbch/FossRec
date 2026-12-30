@@ -476,24 +476,22 @@ private fun UpdateBanner(
         modifier = Modifier.fillMaxWidth().padding(horizontal = Dimens.s5, vertical = Dimens.s2),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)
     ) {
-        Row(
-            modifier = Modifier.padding(start = Dimens.s5, top = Dimens.s2, bottom = Dimens.s2, end = Dimens.s2),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
+        Column(Modifier.padding(start = Dimens.f21, top = Dimens.f13, end = Dimens.f8, bottom = Dimens.f5)) {
             Text(
                 stringResource(R.string.update_version_available, version),
                 color = MaterialTheme.colorScheme.onPrimaryContainer,
-                style = MaterialTheme.typography.bodyLarge,
-                modifier = Modifier.weight(1f)
+                style = MaterialTheme.typography.bodyLarge
             )
-            val busy = download is MainViewModel.UpdateDownload.Downloading
-            TextButton(onClick = onInstall, enabled = !busy) {
-                Text(
-                    if (download is MainViewModel.UpdateDownload.Downloading) updateProgressLabel(download)
-                    else stringResource(R.string.update_install)
-                )
+            // Below the text, on the right: side by side, a narrow screen would break the sentence into pieces.
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
+                TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) }
+                TextButton(onClick = onInstall, enabled = download !is MainViewModel.UpdateDownload.Downloading) {
+                    Text(
+                        if (download is MainViewModel.UpdateDownload.Downloading) updateProgressLabel(download)
+                        else stringResource(R.string.update_install)
+                    )
+                }
             }
-            TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) }
         }
     }
 }

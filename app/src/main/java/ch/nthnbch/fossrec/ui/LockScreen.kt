@@ -43,7 +43,7 @@ fun LockScreen(error: String?, onUnlock: () -> Unit) {
                     .fillMaxWidth()
                     .height(Dimens.s7)
             ) {
-                Icon(Icons.Default.Fingerprint, contentDescription = null, modifier = Modifier.size(Dimens.s5 + Dimens.s3))
+                Icon(Icons.Default.Fingerprint, contentDescription = null, modifier = Modifier.size(Dimens.iconInline))
                 Spacer(Modifier.width(Dimens.s3))
                 Text(text = stringResource(R.string.unlock), style = MaterialTheme.typography.labelLarge)
             }

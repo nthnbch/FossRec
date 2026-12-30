@@ -62,41 +62,27 @@ Recordium es una herramienta. Solo tú eres responsable de cómo la uses. El des
     <string name="back">Atrás</string>
     <string name="settings_section_recording">Grabación</string>
     <string name="settings_format_title">Formato</string>
-    <string name="settings_format_body">M4A (AAC, 192 kbps, 44,1 kHz). Se reproduce en todas partes y funciona con la mayoría de herramientas de voz a texto.</string>
-    <string name="settings_split_intro">Las grabaciones largas pueden dividirse automáticamente en varios archivos. La grabación nunca se detiene: la siguiente parte empieza de inmediato y las partes quedan vinculadas en tu lista.</string>
+    <string name="settings_format_body">M4A, 192 kbps. Se reproduce en todas partes</string>
     <string name="settings_split_size_title">Dividir por tamaño</string>
-    <string name="settings_split_size_body">Empieza una nueva parte cuando un archivo alcanza este tamaño. Útil para herramientas limitadas a 100 MB.</string>
+    <string name="settings_split_size_body">Continúa en un archivo nuevo, sin detenerse</string>
     <string name="settings_split_duration_title">Dividir por duración</string>
-    <string name="settings_split_duration_body">Empieza una nueva parte a intervalos regulares.</string>
+    <string name="settings_split_duration_body">Un archivo nuevo a intervalos regulares</string>
     <string name="settings_unit_mb">%1$d MB</string>
     <string name="settings_unit_min">%1$d min</string>
-    <string name="settings_size_estimate">Unos %1$d min de audio por parte</string>
-    <string name="settings_split_note">Si ambas están activadas, se aplica el primer límite alcanzado.</string>
+    <string name="settings_size_estimate">Unos %1$d min por archivo</string>
+    <string name="settings_split_note">Se aplica el primer límite alcanzado</string>
     <string name="settings_section_security">Seguridad y privacidad</string>
-    <string name="settings_lock_title">Bloqueo con huella digital</string>
-    <string name="settings_lock_body">Pide tu huella, rostro o bloqueo de pantalla cada vez que abres Recordium. Desactivado por defecto. Se vuelve a bloquear cada vez que sales de la app.</string>
-    <string name="settings_lock_unavailable">Configura una huella digital, el desbloqueo facial o un bloqueo de pantalla en los ajustes del teléfono para usar esta opción.</string>
+    <string name="settings_lock_title">Bloquear la app</string>
+    <string name="settings_lock_body">Huella, cara o PIN cada vez que la abres</string>
+    <string name="settings_lock_unavailable">Configura primero un bloqueo de pantalla en tu teléfono</string>
     <string name="settings_local_title">100 % local</string>
     <string name="settings_local_body">Sin cuenta, sin seguimiento, e internet solo lo usa la búsqueda de actualizaciones opcional y su descarga (desactivada por defecto). Las grabaciones permanecen en el almacenamiento privado de la app en tu dispositivo.</string>
     <string name="settings_section_appearance">Apariencia</string>
     <string name="settings_theme_title">Tema</string>
-    <string name="settings_theme_body">Auto sigue el modo claro u oscuro del teléfono.</string>
-    <string name="theme_auto">Auto</string>
     <string name="theme_light">Claro</string>
     <string name="theme_dark">Oscuro</string>
     <string name="settings_language_title">Idioma</string>
-    <string name="settings_language_body">Elige el idioma de la app o sigue el del teléfono.</string>
-    <string name="language_system">Predeterminado del teléfono</string>
-    <string name="settings_section_tips">Consejos</string>
-    <string name="settings_refresh_title">Actualización de la lista</string>
-    <string name="settings_refresh_body">Al detener una grabación, la lista se actualiza sola y la nueva grabación aparece arriba.</string>
-    <string name="settings_swipe_title">Desliza para eliminar</string>
-    <string name="settings_swipe_body">Desliza una grabación a la izquierda o a la derecha para eliminarla. Siempre se te pide confirmación antes.</string>
-    <string name="settings_widget_title">Widget de la pantalla de inicio</string>
-    <string name="settings_widget_body">Añade el widget Mini (un botón) o el widget Grande (temporizador, pausa y reanudar) desde tu launcher.</string>
-    <string name="settings_section_legal">Aviso legal</string>
     <string name="settings_legal_title">Grabación y consentimiento</string>
-    <string name="settings_legal_body">Grabar a personas sin su consentimiento es ilegal en muchos países. Toca para leer el aviso completo.</string>
     <string name="settings_version">Versión %1$s</string>
     <string name="lock_disable_title">Desactivar el bloqueo</string>
     <string name="lock_disable_subtitle">Confirma que eres tú</string>
@@ -105,25 +91,28 @@ Recordium es una herramienta. Solo tú eres responsable de cómo la uses. El des
     <string name="settings_metadata_title">Sin metadatos</string>
     <string name="settings_metadata_body">Sin ubicación, sin nombre del dispositivo, sin fecha de grabación dentro de los archivos de audio: se borran al guardar una grabación. Solo queda el nombre del archivo (que contiene la fecha y la hora).</string>
     <string name="settings_permissions_title">Permisos</string>
-    <string name="settings_permissions_body">Micrófono: necesario para grabar. Notificaciones: solo para mostrar la grabación en la barra de notificaciones con los botones Pausa y Detener. Si los rechazas, la grabación funciona exactamente igual desde la app y los widgets. Eso es todo: sin almacenamiento, ubicación ni contactos. Internet solo se solicita para la búsqueda de actualizaciones opcional, y la instalación de apps solo cuando tocas Instalar en una actualización.</string>
+    <string name="settings_permissions_body">Micrófono: necesario para grabar. Notificaciones: para mostrar la grabación en la barra de notificaciones con los botones Pausa y Detener, y para anunciar una nueva versión si la búsqueda automática está activada. Si los rechazas, la grabación funciona exactamente igual desde la app y los widgets. Eso es todo: sin almacenamiento, ubicación ni contactos. Internet solo se solicita para la búsqueda de actualizaciones opcional, y la instalación de apps solo cuando tocas Instalar en una actualización.</string>
     <string name="settings_section_updates">Actualizaciones</string>
-    <string name="settings_update_title">Buscar actualizaciones</string>
-    <string name="settings_update_body">Pregunta a GitHub si existe una versión más reciente, cada vez que abres Recordium. Desactivado por defecto: es lo único en Recordium que usa internet. La descarga solo se hace cuando tocas Instalar y Android siempre pide confirmación. No se envía nada sobre ti ni sobre tus grabaciones.</string>
-    <string name="update_check">Comprobar ahora</string>
-    <string name="update_checking">Comprobando…</string>
+    <string name="settings_update_body">Pregunta a GitHub si existe una versión más reciente, una vez al día y cada vez que abres Recordium. Desactivado por defecto: es lo único en Recordium que usa internet. La descarga solo se hace cuando tocas Instalar y Android siempre pide confirmación. No se envía nada sobre ti ni sobre tus grabaciones.</string>
+    <string name="update_check">Buscar actualizaciones</string>
+    <string name="update_checking">Buscando…</string>
     <string name="update_uptodate">Actualizada</string>
     <string name="update_version_available">Versión %1$s disponible</string>
-    <string name="update_error">No se pudo contactar con GitHub</string>
+    <string name="update_error">No se puede acceder a GitHub</string>
     <string name="update_install">Descargar e instalar</string>
     <string name="update_downloading">Descargando… %1$d %%</string>
     <string name="update_downloading_unknown">Descargando…</string>
     <string name="update_permission">Permite que Recordium instale apps y vuelve a tocar.</string>
     <string name="update_download_error">Error en la descarga</string>
-    <string name="settings_changelog_title">Novedades</string>
-    <string name="settings_changelog_body">Consulta las notas de versión de Recordium.</string>
     <string name="settings_changelog">Novedades</string>
     <string name="changelog_current">Instalada</string>
 
+    <string-array name="changelog_3_11">
+        <item>Novedad: una notificación cuando sale una nueva versión, si activas la búsqueda automática</item>
+        <item>Ajustes reorganizados: el mismo orden, los mismos botones y las mismas palabras en todas las apps Dominium</item>
+        <item>Textos de ajustes mucho más cortos; los detalles, a un toque</item>
+        <item>Los iconos de la lista tienen el mismo tamaño que en las otras apps</item>
+    </string-array>
     <string-array name="changelog_3_10">
         <item>Título más grande y pantalla de bloqueo más sencilla, sin candado.</item>
     </string-array>
@@ -156,4 +145,11 @@ Recordium es una herramienta. Solo tú eres responsable de cómo la uses. El des
         <item>Desactivar el bloqueo con huella ahora pide tu huella.</item>
         <item>Los ajustes explican dónde se guardan los archivos, que no se conservan metadatos y qué permisos se usan.</item>
     </string-array>
+    <string name="settings_system">Sistema</string>
+    <string name="settings_privacy_title">Lo que sale de la app</string>
+    <string name="settings_privacy_body">Nada sobre tus grabaciones</string>
+    <string name="settings_update_auto">Búsqueda automática</string>
+    <string name="settings_update_auto_hint">Una notificación cuando sale una nueva versión</string>
+    <string name="settings_source">Código fuente</string>
+    <string name="update_notice">Toca para descargarla e instalarla</string>
 </resources>

@@ -14,8 +14,8 @@ android {
         applicationId = "ch.nthnbch.fossrec"
         minSdk = 26
         targetSdk = 34
-        versionCode = 13
-        versionName = "3.10"
+        versionCode = 14
+        versionName = "3.11"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {

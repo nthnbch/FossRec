@@ -49,6 +49,11 @@ class SettingsRepository(context: Context) {
         state.value = new
     }
 
+    /** The newest version already announced by a notification. */
+    var lastUpdateNotified: String?
+        get() = prefs.getString(KEY_UPDATE_NOTIFIED, null)
+        set(value) = prefs.edit().putString(KEY_UPDATE_NOTIFIED, value).apply()
+
     fun isDisclaimerAccepted(): Boolean = prefs.getBoolean(KEY_DISCLAIMER, false)
 
     fun setDisclaimerAccepted(accepted: Boolean) {
@@ -69,6 +74,7 @@ class SettingsRepository(context: Context) {
         const val KEY_MAX_DURATION_MIN = "max_duration_min"
         const val KEY_LOCK = "lock_enabled"
         const val KEY_UPDATE_CHECK = "update_check"
+        const val KEY_UPDATE_NOTIFIED = "update_notified"
         const val KEY_THEME = "theme_mode"
         const val KEY_LANGUAGE = "language"
         const val KEY_DISCLAIMER = "disclaimer_accepted"

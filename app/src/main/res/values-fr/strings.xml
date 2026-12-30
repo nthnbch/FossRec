@@ -72,41 +72,27 @@ Recordium est un outil. Vous seul êtes responsable de l\'usage que vous en fait
     <string name="back">Retour</string>
     <string name="settings_section_recording">Enregistrement</string>
     <string name="settings_format_title">Format</string>
-    <string name="settings_format_body">M4A (AAC, 192 kb/s, 44,1 kHz). Lisible partout et compatible avec la plupart des outils de transcription.</string>
-    <string name="settings_split_intro">Les longs enregistrements peuvent être découpés automatiquement en plusieurs fichiers. L\'enregistrement ne s\'arrête jamais : la partie suivante démarre aussitôt, et les parties restent liées dans votre liste.</string>
+    <string name="settings_format_body">M4A, 192 kb/s. Lisible partout</string>
     <string name="settings_split_size_title">Découper selon la taille</string>
-    <string name="settings_split_size_body">Démarre une nouvelle partie quand un fichier atteint cette taille. Utile pour les outils limités à 100 Mo.</string>
+    <string name="settings_split_size_body">Continue dans un nouveau fichier, sans s’arrêter</string>
     <string name="settings_split_duration_title">Découper selon la durée</string>
-    <string name="settings_split_duration_body">Démarre une nouvelle partie à intervalle régulier.</string>
+    <string name="settings_split_duration_body">Un nouveau fichier à intervalle régulier</string>
     <string name="settings_unit_mb">%1$d Mo</string>
     <string name="settings_unit_min">%1$d min</string>
-    <string name="settings_size_estimate">Environ %1$d min d\'audio par partie</string>
-    <string name="settings_split_note">Si les deux sont activés, la première limite atteinte s\'applique.</string>
-    <string name="settings_section_security">Sécurité et confidentialité</string>
-    <string name="settings_lock_title">Verrouillage par empreinte</string>
-    <string name="settings_lock_body">Demande votre empreinte, votre visage ou votre code d\'écran à chaque ouverture de Recordium. Désactivé par défaut. Se reverrouille chaque fois que vous quittez l\'application.</string>
-    <string name="settings_lock_unavailable">Configurez une empreinte, un déverrouillage facial ou un verrouillage d\'écran dans les réglages du téléphone pour utiliser cette option.</string>
+    <string name="settings_size_estimate">Environ %1$d min par fichier</string>
+    <string name="settings_split_note">La première limite atteinte compte</string>
+    <string name="settings_section_security">Sécurité et vie privée</string>
+    <string name="settings_lock_title">Verrouiller l’app</string>
+    <string name="settings_lock_body">Empreinte, visage ou code à chaque ouverture</string>
+    <string name="settings_lock_unavailable">Configurez d’abord un verrouillage d’écran sur le téléphone</string>
     <string name="settings_local_title">100 % local</string>
     <string name="settings_local_body">Aucun compte, aucun suivi, et Internet n\'est utilisé que par la recherche de mises à jour optionnelle et son téléchargement (désactivée par défaut). Les enregistrements restent dans le stockage privé de l\'application, sur votre appareil.</string>
     <string name="settings_section_appearance">Apparence</string>
     <string name="settings_theme_title">Thème</string>
-    <string name="settings_theme_body">Auto suit le mode clair ou sombre du téléphone.</string>
-    <string name="theme_auto">Auto</string>
     <string name="theme_light">Clair</string>
     <string name="theme_dark">Sombre</string>
     <string name="settings_language_title">Langue</string>
-    <string name="settings_language_body">Choisissez la langue de l\'application, ou suivez celle du téléphone.</string>
-    <string name="language_system">Langue du téléphone</string>
-    <string name="settings_section_tips">Astuces</string>
-    <string name="settings_refresh_title">Rafraîchissement de la liste</string>
-    <string name="settings_refresh_body">Quand vous arrêtez un enregistrement, la liste se rafraîchit toute seule et le nouvel enregistrement apparaît en haut.</string>
-    <string name="settings_swipe_title">Glisser pour supprimer</string>
-    <string name="settings_swipe_body">Glissez un enregistrement vers la gauche ou la droite pour le supprimer. Une confirmation est toujours demandée.</string>
-    <string name="settings_widget_title">Widget d\'écran d\'accueil</string>
-    <string name="settings_widget_body">Ajoutez le widget Mini (un bouton) ou le widget Grand (chrono, pause et reprise) depuis votre lanceur.</string>
-    <string name="settings_section_legal">Mentions légales</string>
     <string name="settings_legal_title">Enregistrement et consentement</string>
-    <string name="settings_legal_body">Enregistrer des personnes sans leur consentement est illégal dans de nombreux pays. Touchez pour lire l\'avis complet.</string>
     <string name="settings_version">Version %1$s</string>
     <string name="lock_disable_title">Désactiver le verrouillage</string>
     <string name="lock_disable_subtitle">Confirmez que c\'est bien vous</string>
@@ -115,25 +101,28 @@ Recordium est un outil. Vous seul êtes responsable de l\'usage que vous en fait
     <string name="settings_metadata_title">Aucune métadonnée</string>
     <string name="settings_metadata_body">Aucune localisation, aucun nom d\'appareil, aucune date d\'enregistrement dans les fichiers audio : ils sont effacés à la sauvegarde. Seul le nom du fichier (qui contient la date et l\'heure) subsiste.</string>
     <string name="settings_permissions_title">Autorisations</string>
-    <string name="settings_permissions_body">Micro : nécessaire pour enregistrer. Notifications : uniquement pour afficher l\'enregistrement dans la barre de notification avec les boutons Pause et Arrêter. Si vous les refusez, l\'enregistrement fonctionne exactement pareil depuis l\'application et les widgets. C\'est tout : pas de stockage, de localisation ni de contacts. Internet n\'est demandé que pour la recherche de mises à jour optionnelle, et l\'installation d\'applications uniquement quand vous touchez Installer sur une mise à jour.</string>
+    <string name="settings_permissions_body">Micro : nécessaire pour enregistrer. Notifications : pour afficher l\'enregistrement dans la barre de notification avec les boutons Pause et Arrêter, et pour annoncer une nouvelle version si la recherche automatique est activée. Si vous les refusez, l\'enregistrement fonctionne exactement pareil depuis l\'application et les widgets. C\'est tout : pas de stockage, de localisation ni de contacts. Internet n\'est demandé que pour la recherche de mises à jour optionnelle, et l\'installation d\'applications uniquement quand vous touchez Installer sur une mise à jour.</string>
     <string name="settings_section_updates">Mises à jour</string>
-    <string name="settings_update_title">Rechercher les mises à jour</string>
-    <string name="settings_update_body">Demande à GitHub s\'il existe une version plus récente, à chaque ouverture de Recordium. Désactivé par défaut : c\'est la seule chose dans Recordium qui utilise internet. Rien n\'est téléchargé tant que vous ne touchez pas Installer, et Android demande toujours confirmation. Rien sur vous ou vos enregistrements n\'est envoyé.</string>
-    <string name="update_check">Vérifier maintenant</string>
-    <string name="update_checking">Vérification…</string>
+    <string name="settings_update_body">Demande à GitHub s\'il existe une version plus récente, une fois par jour et à chaque ouverture de Recordium. Désactivé par défaut : c\'est la seule chose dans Recordium qui utilise internet. Rien n\'est téléchargé tant que vous ne touchez pas Installer, et Android demande toujours confirmation. Rien sur vous ou vos enregistrements n\'est envoyé.</string>
+    <string name="update_check">Rechercher une mise à jour</string>
+    <string name="update_checking">Recherche…</string>
     <string name="update_uptodate">À jour</string>
     <string name="update_version_available">Version %1$s disponible</string>
-    <string name="update_error">Impossible de joindre GitHub</string>
+    <string name="update_error">GitHub est inaccessible</string>
     <string name="update_install">Télécharger et installer</string>
     <string name="update_downloading">Téléchargement… %1$d %%</string>
     <string name="update_downloading_unknown">Téléchargement…</string>
     <string name="update_permission">Autorisez Recordium à installer des applications, puis touchez à nouveau.</string>
     <string name="update_download_error">Échec du téléchargement</string>
-    <string name="settings_changelog_title">Nouveautés</string>
-    <string name="settings_changelog_body">Consulter les notes de version de Recordium.</string>
     <string name="settings_changelog">Nouveautés</string>
     <string name="changelog_current">Installée</string>
 
+    <string-array name="changelog_3_11">
+        <item>Nouveau : une notification quand une nouvelle version sort, si la recherche automatique est activée</item>
+        <item>Page Réglages réorganisée : même ordre, mêmes boutons et mêmes mots dans toutes les apps Dominium</item>
+        <item>Textes des réglages beaucoup plus courts ; les détails restent à un clic</item>
+        <item>Les icônes de la liste ont la même taille que dans les autres apps</item>
+    </string-array>
     <string-array name="changelog_3_10">
         <item>Titre plus grand, et écran verrouillé plus simple, sans cadenas.</item>
     </string-array>
@@ -166,4 +155,11 @@ Recordium est un outil. Vous seul êtes responsable de l\'usage que vous en fait
         <item>Désactiver le verrouillage par empreinte demande maintenant votre empreinte.</item>
         <item>Les réglages expliquent où sont stockés les fichiers, qu\'aucune métadonnée n\'est conservée et quelles permissions sont utilisées.</item>
     </string-array>
+    <string name="settings_system">Système</string>
+    <string name="settings_privacy_title">Ce qui sort de l’app</string>
+    <string name="settings_privacy_body">Rien sur les enregistrements</string>
+    <string name="settings_update_auto">Recherche automatique</string>
+    <string name="settings_update_auto_hint">Une notification quand une nouvelle version sort</string>
+    <string name="settings_source">Code source</string>
+    <string name="update_notice">Touchez pour la télécharger et l’installer</string>
 </resources>

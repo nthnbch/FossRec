@@ -105,7 +105,9 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     init {
         // Automatic check at launch, only when the user opted in.
-        if (settingsRepository.load().updateCheckEnabled) checkForUpdate()
+        val enabled = settingsRepository.load().updateCheckEnabled
+        UpdateJob.apply(application, enabled)
+        if (enabled) checkForUpdate()
     }
 
     private val audioPlayer = AudioPlayer(application).apply {
