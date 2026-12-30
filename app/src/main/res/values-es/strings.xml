@@ -124,6 +124,9 @@ Recordium es una herramienta. Solo tú eres responsable de cómo la uses. El des
     <string name="settings_changelog">Novedades</string>
     <string name="changelog_current">Instalada</string>
 
+    <string-array name="changelog_3_10">
+        <item>Título más grande y pantalla de bloqueo más sencilla, sin candado.</item>
+    </string-array>
     <string-array name="changelog_3_9">
         <item>Nueva página de ajustes: tarjetas más claras, con todas las opciones a la vista.</item>
     </string-array>

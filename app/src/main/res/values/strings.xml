@@ -134,6 +134,9 @@ Recordium is a tool. You alone are responsible for how you use it. The developer
     <string name="settings_changelog">What\'s new</string>
     <string name="changelog_current">Installed</string>
 
+    <string-array name="changelog_3_10">
+        <item>Larger title, and a simpler lock screen without the padlock.</item>
+    </string-array>
     <string-array name="changelog_3_9">
         <item>New settings page: clearer cards, with every option visible at a glance.</item>
     </string-array>

@@ -35,7 +35,7 @@ import ch.nthnbch.fossrec.RecordingService
 import ch.nthnbch.fossrec.SortMode
 import ch.nthnbch.fossrec.data.AudioRecording
 import ch.nthnbch.fossrec.data.ListRow
-import ch.nthnbch.fossrec.ui.theme.BrandFamily
+import ch.nthnbch.fossrec.ui.theme.BrandTitle
 import ch.nthnbch.fossrec.ui.theme.Dimens
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -100,20 +100,14 @@ fun MainScreen(viewModel: MainViewModel = viewModel()) {
         topBar = {
             TopAppBar(
                 title = {
-                    Text(
-                        text = stringResource(R.string.app_name),
-                        style = MaterialTheme.typography.titleLarge,
-                        fontFamily = BrandFamily,
-                        color = MaterialTheme.colorScheme.primary
-                    )
+                    Text(stringResource(R.string.app_name), style = BrandTitle)
                 },
                 actions = {
                     Box {
                         IconButton(onClick = { showSortMenu = true }, modifier = Modifier.size(Dimens.iconTarget)) {
                             Icon(
                                 Icons.Default.Sort,
-                                contentDescription = stringResource(R.string.sort_by),
-                                modifier = Modifier.size(Dimens.icon)
+                                contentDescription = stringResource(R.string.sort_by)
                             )
                         }
                         DropdownMenu(expanded = showSortMenu, onDismissRequest = { showSortMenu = false }) {
@@ -132,11 +126,7 @@ fun MainScreen(viewModel: MainViewModel = viewModel()) {
                         }
                     }
                     IconButton(onClick = { showSettings = true }, modifier = Modifier.size(Dimens.iconTarget)) {
-                        Icon(
-                            Icons.Default.Settings,
-                            contentDescription = stringResource(R.string.settings),
-                            modifier = Modifier.size(Dimens.icon)
-                        )
+                        Icon(Icons.Default.Settings, contentDescription = stringResource(R.string.settings))
                     }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.surface)
